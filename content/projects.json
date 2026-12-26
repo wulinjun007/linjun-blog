@@ -525,5 +525,21 @@
     "repoUrl": "https://github.com/wulinjun007/v0-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "axure-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Axure RP 官网首页 · 1:1 复刻",
+    "tagline": "把 Axure RP 11 的产品官网，从首屏到页脚逐像素搬进浏览器。",
+    "desc": "还原渐变首屏、产品界面长图、三组功能展示、无代码互动、团队分享、合作伙伴与 CTA；固定导航滚动收缩、下拉菜单、全屏滑出菜单与进场动画均可操作，桌机 / 平板 / 手机三档断点完整适配。",
+    "problem": "一个同时有固定收缩导航、超大产品截图、数据横幅、进场动画和移动端全屏菜单的 SaaS 官网，能否不依赖原站做到 1:1，而不是「看起来差不多」？",
+    "solution": "以原站的结构、字号、间距、断点与图片素材重建为 Vite + 原生 HTML/CSS/JS 静态站：字体、图片与 favicon 全部本地化，并改为相对路径部署到 GitHub Pages；用 Playwright 在 1440 / 1024 / 768 / 390 四档视口核对尺寸与交互，1440 页面高度与原站同为 5900px，关键元素误差在 1px 内。",
+    "stack": ["1:1 复刻", "静态站点", "Playwright"],
+    "url": "https://wulinjun007.github.io/axure-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/axure-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]

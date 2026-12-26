@@ -414,5 +414,21 @@
     "repoUrl": "https://github.com/wulinjun007/v0-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "axure-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Axure RP homepage · 1:1 replica",
+    "tagline": "The Axure RP 11 product homepage, rebuilt pixel for pixel from hero to footer.",
+    "desc": "Gradient hero, product screenshot, three feature sections, no-code interactions, team sharing, partner band and CTA — with a shrinking sticky header, dropdown navigation, full-screen slide-out menu and scroll reveals, all adapted across desktop, tablet and mobile breakpoints.",
+    "problem": "Can a SaaS homepage with a shrinking fixed navigation, oversized product screenshot, stat banner, reveal animations and a full-screen mobile menu be rebuilt truly 1:1 without depending on the live site?",
+    "solution": "Rebuilt it as a Vite + vanilla HTML/CSS/JS static site using the original structure, type scale, spacing, breakpoints and image assets. All fonts, images and the favicon are local and loaded through relative paths for GitHub Pages. Playwright checks at 1440, 1024, 768 and 390 verified dimensions and interactions: at 1440 the page is 5900px tall just like the original, with key elements within 1px.",
+    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "url": "https://wulinjun007.github.io/axure-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/axure-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
