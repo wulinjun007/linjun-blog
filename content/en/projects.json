@@ -450,5 +450,26 @@
     "repoUrl": "https://github.com/wulinjun007/framer-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "bolt-new-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Bolt.new homepage · 1:1 replica",
+    "tagline": "Bolt.new's “build apps with words” homepage, moved into the browser with its typewriter prompt, auth dialog and animated showcase sections.",
+    "desc": "Rebuilt the animated gradient hero with grain, looping typewriter placeholder, editable multi-line prompt, Plan / Generate plan toggle, attachments and Enhance menu, Standard / Max model rotation, four synchronized design-system slides, grain and footer shimmer canvases, Solutions / Resources mega-menus, mobile drawer and full sign-in / sign-up dialogs. Kept the captured DOM and compiled styles, and rebuilt interactions in Vite with vanilla JS modules; all fonts and assets are localized and work under a GitHub Pages sub-path.",
+    "problem": "Can an AI app-builder homepage carried by gradient atmosphere, a chat-style prompt and dozens of micro-interactions keep the same look, input feel and complete interactions once detached from the live site?",
+    "solution": "Kept the captured homepage DOM, design tokens and compiled styles, then added each state and interaction as vanilla JS modules over a static Vite build: prompt editor, Plan mode, plus menu, type selector, model and design-system carousels, auth flow, mega-menus, mobile drawer, grain and shimmer canvases, and draggable logo wall. All assets use relative paths and were verified under a GitHub Pages sub-path at 1440×900 and 390×844 with no failed requests or horizontal overflow.",
+    "stack": [
+      "1:1 replica",
+      "Vite",
+      "Static site",
+      "Chromium"
+    ],
+    "url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/bolt-new-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
