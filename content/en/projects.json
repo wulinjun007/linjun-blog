@@ -345,5 +345,21 @@
     "repoUrl": "https://github.com/wulinjun007/mockplus-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "transparent-textures-black",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Transparent Textures · Black Edition 1:1 replica",
+    "tagline": "A 397-texture online library rebuilt as a monochrome black edition with live tinting, filtering and wallpaper export.",
+    "desc": "Recreates the homepage, inline colour picker, tag autocomplete, pattern cards, CSS copy and all 397 wallpaper pages, with 397 transparent textures, a black-scale default palette and layouts aligned with the original on desktop and mobile.",
+    "problem": "The hard part of an online texture library isn't the homepage layout, but making all 397 texture pages, live background previews, the colour picker and canvas wallpaper export actually work — while turning the original's vivid default palette into a cohesive black edition.",
+    "solution": "Rebuilt it as a dependency-free static site with the original structure, key dimensions and breakpoints. Collected each of the 397 textures with its name, author, tags and source, then rewrote the colour picker, search autocomplete, clipboard copy, lazy loading and six-size wallpaper generator. Recrafted the interface in black, white and grey, replaced the original's broken white-wall-2.png with a matching synthetic texture, and deployed to GitHub Pages.",
+    "stack": ["1:1 replica", "Static site", "Black theme"],
+    "url": "https://wulinjun007.github.io/transparent-textures-black/",
+    "repoUrl": "https://github.com/wulinjun007/transparent-textures-black",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

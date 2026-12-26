@@ -345,5 +345,21 @@
     "repoUrl": "https://github.com/wulinjun007/mockplus-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "transparent-textures-black",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Transparent Textures 黑色版 · 1:1 复刻",
+    "tagline": "把 397 个透明纹理的在线纹理库，做成可实时换色、筛选与生成壁纸的黑色版本。",
+    "desc": "完整复刻首页、内联取色器、搜索联想、纹理卡片、CSS 复制与 397 个壁纸生成页；收录 397 张透明纹理，默认黑色阶配色，桌面与移动端布局对齐原站。",
+    "problem": "一个以纹理素材库为核心的网站，复刻难点不在首页排版，而在 397 个纹理页、实时背景预览、取色器和 Canvas 壁纸导出都要真的能用；同时希望把原本斑斓的默认配色换成统一的黑色版本。",
+    "solution": "按原站结构、关键尺寸和断点重建为零依赖纯静态站；逐条采集 397 个纹理的名称、作者、标签与出处，重写取色器、搜索联想、剪贴板复制、懒加载和六种尺寸的壁纸生成；用黑、白、灰重做界面配色，补上原站失效的 white-wall-2.png，并部署到 GitHub Pages。",
+    "stack": ["1:1 复刻", "静态站点", "黑色主题"],
+    "url": "https://wulinjun007.github.io/transparent-textures-black/",
+    "repoUrl": "https://github.com/wulinjun007/transparent-textures-black",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
