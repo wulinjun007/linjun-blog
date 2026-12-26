@@ -309,5 +309,21 @@
     "repoUrl": "https://github.com/wulinjun007/opengame-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "protopie-clone",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "ProtoPie zh-CN homepage · 1:1 replica",
+    "tagline": "A high-fidelity prototyping homepage, rebuilt together with its interactive editor demo.",
+    "desc": "The hero, industry use cases, customer stories, feature accordion, comparison chart and resource gallery are rebuilt 1:1 — including a clickable five-step ProtoPie editor walkthrough and a local support widget.",
+    "problem": "A product site whose whole pitch is high-fidelity interaction isn't really copied if the rebuild stops at static screenshots.",
+    "solution": "Rebuilt the full page and scroll-driven color shifts in plain HTML, CSS and JavaScript. The editor demo became a working five-step walkthrough, every tab and carousel stays interactive, and all images, fonts and videos were localized and compressed from 47MB to 3.3MB before deploying to GitHub Pages.",
+    "stack": ["1:1 replica", "Static site", "Interactive demo"],
+    "url": "https://wulinjun007.github.io/protopie-clone/",
+    "repoUrl": "https://github.com/wulinjun007/protopie-clone",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
