@@ -377,5 +377,21 @@
     "repoUrl": "https://github.com/wulinjun007/lovable-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "opendesign-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "OpenDesign zh-CN homepage · 1:1 replica",
+    "tagline": "An AI creation homepage with a WebGL hero and scroll-driven storytelling, rebuilt in the browser.",
+    "desc": "Rebuilt the three-slide promo carousel and countdown, condensing navigation, WebGL mist hero, four-step scroll story, five showcase categories, open-source stats, FAQ and footer; the layout matches the original at 16,462px on desktop and 11,107px on mobile.",
+    "problem": "Can a long homepage built on WebGL, scroll-driven storytelling, multiple videos, shadow-DOM promo copy and constant motion keep the same layout, pacing and interactions without depending on the live site?",
+    "solution": "Kept the original structure and stylesheet order, localized every font, image, video and data snapshot, removed analytics and tracking, rebuilt the three-slide promo carousel, and fixed CSS-variable and asset resolution under a GitHub Pages sub-path. Compared against the live site with Playwright at 1440px and 390px, with layouts, interactions and asset loads all verified error-free.",
+    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "url": "https://wulinjun007.github.io/opendesign-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/opendesign-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

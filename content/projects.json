@@ -377,5 +377,21 @@
     "repoUrl": "https://github.com/wulinjun007/lovable-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "opendesign-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "OpenDesign 中文官网首页 · 1:1 复刻",
+    "tagline": "把一套带 WebGL 首屏与滚动叙事的 AI 创作官网，完整搬进浏览器。",
+    "desc": "还原三页活动轮播与倒计时、吸顶导航、WebGL 雾化首屏、四步滚动叙事、5 类作品展示、开源数据看板、FAQ 与页脚；桌面端 16462px、移动端 11107px 的布局与原站逐项一致。",
+    "problem": "一个同时使用 WebGL 背景、滚动驱动叙事、多段视频、Shadow DOM 活动文案和大量动效的长官网，脱离原站后还能保持 1:1 的版式、节奏与交互吗？",
+    "solution": "保留原站结构与样式顺序，将字体、图片、视频与数据快照全部本地化，移除统计与追踪脚本；重写三页活动横幅并修复子路径下的 CSS 变量与资源解析，再用 Playwright 同条件对比原站与 GitHub Pages 成品，验证 1440px 与 390px 下布局、交互和资源加载均无报错。",
+    "stack": ["1:1 复刻", "静态站点", "Playwright"],
+    "url": "https://wulinjun007.github.io/opendesign-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/opendesign-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
