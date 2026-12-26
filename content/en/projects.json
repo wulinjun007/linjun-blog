@@ -361,5 +361,21 @@
     "repoUrl": "https://github.com/wulinjun007/transparent-textures-black",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "lovable-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Lovable homepage · 1:1 replica",
+    "tagline": "The AI app-builder homepage—gradient, motion and interactions—moved into the browser.",
+    "desc": "Rebuilt the SVG gradient hero with parallax entrance, typewriter AI composer, Solutions and Resources mega-menus, rotating customer logos, five-story accordion, draw-in growth chart and glowing footer CTA, with every font, photo, logo and inline SVG localized and full desktop/mobile support.",
+    "problem": "An AI product homepage carried by visual atmosphere, scroll storytelling and dozens of micro-interactions—can it feel the same once detached from the live site?",
+    "solution": "Kept the original DOM structure, design tokens and compiled styles, and rebuilt it as a build-free static site: vanilla JS reimplements the composer, mega-menus, story accordions, logo rotation, chart entrance and adaptive header. All fonts, photos, logos and inline SVGs are localized, paths switched to relative and deployed to GitHub Pages, with loading and interaction checks run in Playwright from 390 to 1920px.",
+    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "url": "https://wulinjun007.github.io/lovable-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/lovable-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

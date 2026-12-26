@@ -361,5 +361,21 @@
     "repoUrl": "https://github.com/wulinjun007/transparent-textures-black",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "lovable-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Lovable 官网首页 · 1:1 复刻",
+    "tagline": "把「一句话生成应用」的 AI 建站平台首页，连同渐变、动效与交互一起搬进浏览器。",
+    "desc": "还原 SVG 渐变 Hero 与视差入场、轮播打字的 AI Composer、Solutions / Resources 大菜单、9 个客户 Logo 轮换、5 个客户故事手风琴、增长图表绘制与彩色光晕 Footer CTA；字体、图片、矢量与图标全部本地化，桌面与移动端完整适配。",
+    "problem": "一个靠视觉氛围、滚动叙事和大量微交互撑起来的 AI 产品首页，脱离原站后还能不能保持同样的质感与节奏？",
+    "solution": "沿用原站 DOM 结构、设计变量与编译样式，重建为无构建依赖的纯静态站：用原生 JS 重写 Composer 输入、下拉菜单、故事手风琴、Logo 轮换、图表入场和自适应页头；将字体、照片、Logo 与内联 SVG 全部本地化，资源改为相对路径并部署到 GitHub Pages，在 390–1920 宽度下用 Playwright 实测加载与交互。",
+    "stack": ["1:1 复刻", "静态站点", "Playwright"],
+    "url": "https://wulinjun007.github.io/lovable-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/lovable-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
