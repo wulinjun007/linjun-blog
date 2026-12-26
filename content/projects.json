@@ -541,5 +541,25 @@
     "repoUrl": "https://github.com/wulinjun007/axure-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "framer-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Framer 官网首页 · 1:1 复刻",
+    "tagline": "把 AI 建站平台 Framer 的整页官网，连同演示视频、滚动联动的 Agents 面板与平台功能区一起搬进浏览器。",
+    "desc": "还原固定顶栏与三组大菜单、Hero 21 秒演示视频、客户 Logo 墙、画布编辑器预览、Design / CMS / Code 三张功能卡片及随滚动切换的吸顶 AI 面板、MCP 终端区、Bento 平台网格、双行站点循环画廊、客户故事轮播、Marketplace 与底部 Prompt CTA；桌面 1440px 文档高度 12438px 与原站一致，字体、图片、视频与标志全部本地化并适配移动端。",
+    "problem": "一个包含长页滚动叙事、吸顶交互面板、循环画廊、可输入 Prompt 框和大量界面演示的 AI 建站官网，脱离原站与第三方脚本后，能否只靠本地静态资源保持同样的版式、节奏与交互？",
+    "solution": "以原生 HTML / CSS / JavaScript 重建全部板块，逐项对照原站核对 1440px 下 10 个板块的高度、间距与换行，并补充 1280 / 1024 / 768 / 390 断点；用 JS 重写三组大菜单、随滚动在 Design / CMS / Code 间切换的 Agents 面板、视频播放控制、Prompt 打字机与建议词条、MCP 复制、语言菜单和 Cookie 持久化；将全部界面素材、Logo、字体与 2.3MB 演示视频本地化，部署到 GitHub Pages 并用 Playwright 验证无报错、无失败请求与移动端无横向溢出。",
+    "stack": [
+      "1:1 复刻",
+      "静态站点",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/framer-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/framer-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]

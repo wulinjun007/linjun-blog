@@ -430,5 +430,25 @@
     "repoUrl": "https://github.com/wulinjun007/axure-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "framer-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Framer homepage · 1:1 replica",
+    "tagline": "Framer's full AI website builder homepage, rebuilt in the browser with its demo video, scroll-linked Agents panel and platform bento grid.",
+    "desc": "Rebuilt the fixed header with three mega menus, 21-second hero demo video, customer logo wall, canvas editor preview, Design / CMS / Code feature cards with a sticky AI chat panel that changes as you scroll, MCP terminal, bento platform grid, dual-row site ticker, customer story carousel, Marketplace browser and prompt CTA. The desktop page matches the original's 12,438px height, with every font, image, video and logo localized and a responsive mobile layout.",
+    "problem": "Can a long AI website builder homepage — with scroll storytelling, a sticky interactive panel, looping galleries, a prompt composer and dense product demos — keep the same layout, pacing and interactions using only local static assets and no third-party scripts?",
+    "solution": "Rebuilt every section in vanilla HTML, CSS and JavaScript, matching the height, spacing and line breaks of all ten desktop sections at 1440px against the live site and adding 1280 / 1024 / 768 / 390 breakpoints. Reimplemented the three mega menus, the scroll-aware Design / CMS / Code agent panel, video controls, typewriter prompt and suggestion chips, MCP copy button, language menu and persistent cookie banner. Localized every visual asset, logo, font and the 2.3MB demo video, deployed to GitHub Pages and verified zero console errors, failed requests or mobile overflow with Playwright.",
+    "stack": [
+      "1:1 replica",
+      "Static site",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/framer-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/framer-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
