@@ -199,6 +199,22 @@
     "cta": "Open the atlas"
   },
   {
+    "id": "texture-atlas",
+    "category": "product",
+    "categoryLabel": "Indie product",
+    "status": "Live",
+    "name": "Texture Atlas · 500 sites with textured backgrounds",
+    "tagline": "500 sites that treat background as a design language.",
+    "desc": "Starting from dot-grid paper, 500 sites sorted into 16 background languages—dot grid, graph paper, print grain, halftone, gradients, organic forms, and 3D—with live previews, search, and favourites.",
+    "problem": "Finding textured web-background references meant jumping between several inspiration galleries.",
+    "solution": "A self-built editorial index: 500 unique sites, 16 background languages, large previews, search and filters, with favourites kept locally.",
+    "stack": ["Background texture", "Web index", "Inspiration"],
+    "url": "https://wulinjun007.github.io/texture-atlas-500/",
+    "repoUrl": "https://github.com/wulinjun007/texture-atlas-500",
+    "external": true,
+    "cta": "Open the atlas"
+  },
+  {
     "id": "folio-motion",
     "category": "experiment",
     "categoryLabel": "Experiment",

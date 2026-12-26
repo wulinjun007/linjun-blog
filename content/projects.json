@@ -199,6 +199,22 @@
     "cta": "打开图谱"
   },
   {
+    "id": "texture-atlas",
+    "category": "product",
+    "categoryLabel": "独立产品",
+    "status": "已上线",
+    "name": "Texture Atlas · 500 个纹理背景网站",
+    "tagline": "500 个把背景做成设计语言的网站。",
+    "desc": "从点阵纸出发，按 16 类背景语言整理全球 500 个网站：点阵、方格、纸张印刷、半调像素、渐变、流体与 3D，附实拍预览、搜索与收藏。",
+    "problem": "想找有质感的网页背景参考，要在好几个灵感画廊之间来回翻。",
+    "solution": "自建并部署的编辑索引：500 个唯一站点、16 类背景语言、大图预览与搜索筛选，收藏存在本地。",
+    "stack": ["背景纹理", "网站索引", "灵感库"],
+    "url": "https://wulinjun007.github.io/texture-atlas-500/",
+    "repoUrl": "https://github.com/wulinjun007/texture-atlas-500",
+    "external": true,
+    "cta": "打开图鉴"
+  },
+  {
     "id": "folio-motion",
     "category": "experiment",
     "categoryLabel": "交互实验",
