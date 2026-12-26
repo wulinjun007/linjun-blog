@@ -325,5 +325,25 @@
     "repoUrl": "https://github.com/wulinjun007/protopie-clone",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "mockplus-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Mockplus homepage · 1:1 replica",
+    "tagline": "An entire design-collaboration homepage, moved locally with all five demo videos.",
+    "desc": "Rebuilt the Double 12 promo banner, dropdown navigation, four product sections, testimonial carousel and five local demo videos; the desktop page matches the original pixel for pixel, with full mobile support.",
+    "problem": "Can a long marketing homepage with a promo banner, multi-level dropdowns, hover tabs, carousels, video modals and a mobile drawer match the original pixel for pixel without depending on the live site?",
+    "solution": "Rebuilt it as a build-free static site from the original structure and styles, localized all images, fonts, scripts and five demo videos, switched to relative paths and deployed to GitHub Pages. Verified 25 interaction and loading checks with Playwright at 1440×900 and 390×844, and added an offline customer-service panel.",
+    "stack": [
+      "1:1 replica",
+      "Static site",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/mockplus-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

@@ -325,5 +325,25 @@
     "repoUrl": "https://github.com/wulinjun007/protopie-clone",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "mockplus-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "摹客官网首页 · 1:1 复刻",
+    "tagline": "把一整页设计协作官网，连同 5 个演示视频一起搬到本地。",
+    "desc": "还原双 12 活动横幅、下拉导航、四个产品区块、评价轮播与 5 个本地演示视频；桌面整页与原站逐像素一致，移动端完整适配。",
+    "problem": "一个同时包含活动横幅、多级下拉菜单、悬停切换、轮播、视频弹窗和移动端抽屉的长官网，能否不依赖原站做到逐像素一致？",
+    "solution": "以原站结构与样式为基础重建为无构建依赖的纯静态站，将图片、字体、脚本与 5 个演示视频全部本地化，资源改为相对路径并部署到 GitHub Pages；用 Playwright 在 1440×900 与 390×844 下实测 25 项交互与加载检查，并补齐离线可用的本地客服面板。",
+    "stack": [
+      "1:1 复刻",
+      "静态站点",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/mockplus-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
