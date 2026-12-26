@@ -1,0 +1,50 @@
+/* The host slot owns the dimensions and its existing brand ring. */
+:where(.avatar-motion) {
+  appearance: none;
+  display: block;
+  border: 0;
+  background: #223abe;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.avatar-motion {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  line-height: 0;
+  flex-shrink: 0;
+  user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.avatar-motion > :is(img, canvas) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.avatar-motion:focus-visible {
+  outline: 2px solid var(--v2-accent, var(--brand));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .avatar-motion[data-active] {
+    transition: transform 240ms cubic-bezier(.22, .86, .28, 1.16), border-color 180ms ease;
+  }
+
+  .avatar-motion[data-active="true"] {
+    transform: scale(1.08);
+  }
+
+  .avatar-motion.v2-nav__logo-mark[data-active="true"] {
+    transform: scale(1.32);
+    border-color: #699aff;
+  }
+}

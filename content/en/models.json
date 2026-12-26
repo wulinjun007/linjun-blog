@@ -1,0 +1,69 @@
+[
+  {
+    "num": "01",
+    "title": "Code review and architecture",
+    "models": [
+      {
+        "name": "Codex CLI · chief engineer",
+        "badge": "Code",
+        "summary": "Architecture design and complex code analysis: drafts independently alongside the in-house solution, then cross-reviews.",
+        "tags": ["Code review"],
+        "verdict": "Independent first, then cross-review: the review round surfaces the blind spot every proposal shared."
+      },
+      {
+        "name": "Claude Code · second opinion",
+        "badge": "Code",
+        "summary": "The same structured prompt dispatched in parallel; the first lines of each reply are model-catalog noise—take the body that follows.",
+        "tags": ["Code review"],
+        "verdict": "External models are for second opinions and cross-checks only; spend their quota sparingly."
+      }
+    ]
+  },
+  {
+    "num": "02",
+    "title": "Chinese content and long tasks",
+    "models": [
+      {
+        "name": "GLM (Zhipu) · controller and Chinese writing",
+        "badge": "Controller",
+        "summary": "Takes the task, decomposes, routes, collects, cross-reviews, and delivers the final call; long-form Chinese writing sits here too.",
+        "tags": ["Chinese content"],
+        "verdict": "Long tasks start with a README and a progress file; when quota runs out, another model resumes from the checkpoint."
+      },
+      {
+        "name": "DeepSeek · executor",
+        "badge": "Execution",
+        "summary": "The execution seat for batch jobs and multi-agent orchestration; takes over long tasks when the primary quota runs low.",
+        "tags": ["Chinese content"],
+        "verdict": "Status has five steps—process designed / implemented / run / read back / accepted—and they are never conflated."
+      }
+    ]
+  },
+  {
+    "num": "03",
+    "title": "Search and verification",
+    "models": [
+      {
+        "name": "Gemini · intelligence researcher",
+        "badge": "Research",
+        "summary": "Web fetching and multimodal reading; after its CLI was shut down by the platform, it moved to the browser and an IDE.",
+        "tags": ["Verification"],
+        "verdict": "When a platform’s risk control fires (Bilibili’s 412, say), stop—don’t work around it."
+      },
+      {
+        "name": "Grok · conversational source material",
+        "badge": "Unverified",
+        "summary": "Lists and numbers produced in conversation go into the knowledge base tagged “source: conversation, not independently verified.”",
+        "tags": ["Verification"],
+        "verdict": "Four grades for any conclusion: verified / public figure / estimate / research judgment."
+      },
+      {
+        "name": "WebSearch sub-agent · search specialist",
+        "badge": "Rate limit",
+        "summary": "Real-time information and competitor research; two concurrent research sub-agents can be enough to trigger a rate limit.",
+        "tags": ["Verification"],
+        "verdict": "Go serial where you can; require writing to files as the work happens so a rate limit can’t wipe everything."
+      }
+    ]
+  }
+]
