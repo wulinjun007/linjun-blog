@@ -59,6 +59,7 @@
 - **v0.app 官网首页 · 1:1 复刻**: 把 Vercel 的 AI 建站平台首页，连同 9 张 Bento 动效卡片与完整子页面一起复刻到 GitHub Pages。 — 以 React 19 + TypeScript + Vite 重建首页、Templates 悬停下拉、Prompt 输入与模型菜单、6 张模板卡片、9 格 Bento 功能区动效、品牌跑马灯、可拖拽的 Ship mobile sites 视频轮播、CTA 与页脚；同时补齐模板库、模板详情、作者页、定价、企业版、学生计划、iOS、FAQ、文档与 AI Policy 等 8 个子页面，并根据浏览器语言自动切换中文界面。
 - **Axure RP 官网首页 · 1:1 复刻**: 把 Axure RP 11 的产品官网，从首屏到页脚逐像素搬进浏览器。 — 还原渐变首屏、产品界面长图、三组功能展示、无代码互动、团队分享、合作伙伴与 CTA；固定导航滚动收缩、下拉菜单、全屏滑出菜单与进场动画均可操作，桌机 / 平板 / 手机三档断点完整适配。
 - **Framer 官网首页 · 1:1 复刻**: 把 AI 建站平台 Framer 的整页官网，连同演示视频、滚动联动的 Agents 面板与平台功能区一起搬进浏览器。 — 还原固定顶栏与三组大菜单、Hero 21 秒演示视频、客户 Logo 墙、画布编辑器预览、Design / CMS / Code 三张功能卡片及随滚动切换的吸顶 AI 面板、MCP 终端区、Bento 平台网格、双行站点循环画廊、客户故事轮播、Marketplace 与底部 Prompt CTA；桌面 1440px 文档高度 12438px 与原站一致，字体、图片、视频与标志全部本地化并适配移动端。
+- **Bolt.new 官网首页 · 1:1 复刻**: 把 Bolt.new「用一句话构建应用」的首页，连同打字机 Prompt、完整登录弹窗与动态展示区一起搬进浏览器。 — 还原动态渐变 Hero 与颗粒、循环打字机占位、可编辑多行 Prompt、Plan / Generate plan 切换、附件与 Enhance 菜单、Standard / Max 模型轮播、四套设计系统同步轮播、首屏与页脚画布动效、Solutions / Resources 大菜单、移动端抽屉与完整登录 / 注册弹窗；保留线上 DOM 与编译样式，用 Vite + 原生 JS 重建交互，字体与全部素材本地化，支持 GitHub Pages 子路径。
 
 ## 订阅与索引
 
