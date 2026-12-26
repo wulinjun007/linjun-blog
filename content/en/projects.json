@@ -293,5 +293,21 @@
     "repoUrl": "https://github.com/wulinjun007/pixso-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "opengame-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "OpenGame homepage · 1:1 replica",
+    "tagline": "An open-source game-making homepage, rebuilt in the browser.",
+    "desc": "Video hero, a scroll-driven five-part feature band, category tabs and hover-to-play cards; all 12 playable game templates run locally in a modal with restart and fullscreen.",
+    "problem": "Can an AI game-creation homepage built around video, scroll storytelling and playable demos keep the exact layout, pacing and interactions without depending on the original site?",
+    "solution": "Aligned every section against the original at 1440×900 and 390×844, kept the original styles and breakpoints, and rebuilt the interactions without dependencies. All fonts, images, videos and 12 game templates were localized, switched to relative paths, and deployed to GitHub Pages as a self-contained static site.",
+    "stack": ["1:1 replica", "Static site", "Playable templates"],
+    "url": "https://wulinjun007.github.io/opengame-replica/",
+    "repoUrl": "https://github.com/wulinjun007/opengame-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

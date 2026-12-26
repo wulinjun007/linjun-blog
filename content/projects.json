@@ -293,5 +293,21 @@
     "repoUrl": "https://github.com/wulinjun007/pixso-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "opengame-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "OpenGame 官网 · 1:1 复刻",
+    "tagline": "让 Agent 做游戏的开源官网，完整搬进浏览器。",
+    "desc": "还原视频首屏、滚动驱动的 5 段特性区、模板库分类切换与悬停试玩；12 个可玩小游戏模板全部本地化，支持在弹窗里直接游玩、重开与全屏。",
+    "problem": "一个以视频、滚动叙事和可玩 Demo 为核心的 AI 游戏官网，能不能在脱离原站的情况下保持一模一样的版式、节奏与交互？",
+    "solution": "按 1440×900 与 390×844 两套视口逐段对齐原站尺寸，保留原有样式与断点，重建无依赖交互脚本；字体、图片、视频与 12 个游戏模板全部本地化，资源改为相对路径并部署到 GitHub Pages，同时可一键在本地启动。",
+    "stack": ["1:1 复刻", "静态站点", "小游戏模板"],
+    "url": "https://wulinjun007.github.io/opengame-replica/",
+    "repoUrl": "https://github.com/wulinjun007/opengame-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
