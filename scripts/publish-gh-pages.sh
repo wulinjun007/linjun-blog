@@ -9,7 +9,9 @@ cd "$(dirname "$0")/.."
 npm run release:check
 
 # Commit out/ as the root of its own tree, without touching the main working tree or index.
+# The index path is reserved with mktemp and then removed: git must create the file itself.
 index="$(mktemp)"
+rm -f "$index"
 trap 'rm -f "$index"' EXIT
 GIT_INDEX_FILE="$index" git --work-tree="$PWD/out" add -A -f
 tree="$(GIT_INDEX_FILE="$index" git write-tree)"
