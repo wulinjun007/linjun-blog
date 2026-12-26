@@ -393,5 +393,26 @@
     "repoUrl": "https://github.com/wulinjun007/opendesign-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "v0-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "v0.app homepage · 1:1 replica",
+    "tagline": "Vercel's AI app builder homepage, rebuilt with nine animated bento cards, a draggable video carousel and full sub-pages.",
+    "desc": "Rebuilt in React 19, TypeScript and Vite: the hero prompt composer with model picker and suggestion chips, a hover Templates mega-menu, six featured template cards, nine animated bento feature cards, brand marquee, draggable mobile-site carousel with hover video playback, CTA and footer — plus eight sub-pages including templates, template details, pricing, enterprise, students, iOS, FAQ, docs and AI policy, with automatic Chinese localization.",
+    "problem": "Can a modern AI product homepage full of scroll-driven motion, a draggable carousel and hover-to-play videos be matched section by section on desktop and mobile inside a React codebase, then hosted under a GitHub Pages sub-path with working deep links?",
+    "solution": "Captured the live DOM, design tokens, fonts and assets, then rebuilt every section in React and Vite with IntersectionObserver-driven bento motion. Verified desktop and mobile coordinates, type and section heights against the original (document height 4839px / 7765px, hero pixel diff below 0.4/255), solved sub-path hosting with Vite base, an asset() helper and 404.html, and regression-tested every route and interaction with Playwright.",
+    "stack": [
+      "1:1 replica",
+      "React",
+      "Vite",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/v0-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/v0-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

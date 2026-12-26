@@ -393,5 +393,26 @@
     "repoUrl": "https://github.com/wulinjun007/opendesign-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "v0-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "v0.app 官网首页 · 1:1 复刻",
+    "tagline": "把 Vercel 的 AI 建站平台首页，连同 9 张 Bento 动效卡片与完整子页面一起复刻到 GitHub Pages。",
+    "desc": "以 React 19 + TypeScript + Vite 重建首页、Templates 悬停下拉、Prompt 输入与模型菜单、6 张模板卡片、9 格 Bento 功能区动效、品牌跑马灯、可拖拽的 Ship mobile sites 视频轮播、CTA 与页脚；同时补齐模板库、模板详情、作者页、定价、企业版、学生计划、iOS、FAQ、文档与 AI Policy 等 8 个子页面，并根据浏览器语言自动切换中文界面。",
+    "problem": "一个由滚动动效、横向拖拽轮播、视频悬停播放和大量本地化素材组成的现代 AI 产品首页，能否在 React 工程里做到桌面与移动端逐屏对齐，同时还能部署在 GitHub Pages 子路径并保持所有深链可用？",
+    "solution": "先同条件采集原站 DOM、设计变量、字体与本地化素材，再用 React + Vite 逐区块重建，Bento 动效由 IntersectionObserver 与 CSS 过渡实现；以 1280×720 与 390×844 的坐标、字号与区块高度核对原站，首页文档高度精确对齐（4839px / 7765px），首屏像素平均差异低于 0.4/255；通过 base 路径、asset() 前缀与 404.html 解决子路径资源与 SPA 深链，最终用 Playwright 回归全部路由与交互。",
+    "stack": [
+      "1:1 复刻",
+      "React",
+      "Vite",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/v0-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/v0-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
