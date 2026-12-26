@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LINJUN · 我是吴林骏，在这里记录游戏交互、智能座舱与复杂系统设计的思考。</title>
+    <link>https://wulinjun007.github.io/linjun-blog/</link>
+    <description>文章、作品与调研笔记：一个游戏交互设计师，如何把 MOBA 主流程、运营活动与座舱接管这类复杂系统，拆到可以验证。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://wulinjun007.github.io/linjun-blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>从游戏交互到智能座舱：92 条 JD 和 30 个作品集告诉我什么</title>
+      <link>https://wulinjun007.github.io/linjun-blog/blog/hmi-research-notes</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/blog/hmi-research-notes</guid>
+      <pubDate>Thu, 24 Dec 2026 02:00:00 GMT</pubDate>
+      <description>做了一次座舱 HMI 的桌面调研：92 条真实 JD、30 个作品集 Benchmark 和人因法规里的硬数字。最大的发现是——异常降级几乎没人写，而这恰好是游戏交互每天都在练的东西。</description>
+    </item>
+    <item>
+      <title>选将流程怎么拆：模式 × 权限 × 维度</title>
+      <link>https://wulinjun007.github.io/linjun-blog/blog/draft-flow-permissions</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/blog/draft-flow-permissions</guid>
+      <pubDate>Sun, 20 Dec 2026 02:00:00 GMT</pubDate>
+      <description>BP 与非 BP、排位与巅峰、单人房间与组队房间——选将流程的分支一多就容易失控。我的做法是拆成三个维度逐层核对，并把「已核」和「待补」分开画。</description>
+    </item>
+    <item>
+      <title>精读笔记：Superpowers，把 AI 编程从随手问变成工作流</title>
+      <link>https://wulinjun007.github.io/linjun-blog/curated/curated-superpowers-workflow</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/curated/curated-superpowers-workflow</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 GMT</pubDate>
+      <description>一个 MIT 开源的 skills 框架，把软件开发拆成强制流程：先梳理需求，再写计划、拆成 2–5 分钟的任务，最后分两段审查。</description>
+    </item>
+    <item>
+      <title>多 AI 会诊：先独立出方案，再互相审</title>
+      <link>https://wulinjun007.github.io/linjun-blog/blog/multi-ai-review</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/blog/multi-ai-review</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
+      <description>把同一个架构问题交给几个 AI：第一轮各自独立作答，第二轮交换摘要互审，剩下的分歧由我来终审。实测下来，评审环节找出了原方案的共同盲点。</description>
+    </item>
+    <item>
+      <title>用 AI 写了个小工具：3 分钟抓 2000 条玩家评论</title>
+      <link>https://wulinjun007.github.io/linjun-blog/blog/feedback-scraper</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/blog/feedback-scraper</guid>
+      <pubDate>Fri, 11 Dec 2026 02:00:00 GMT</pubDate>
+      <description>YouTube、B 站、Steam、应用商店的玩家反馈散在各处。我让 AI 帮忙写了抓取脚本，支持按国家地区拉取，两三分钟 2000 条，成本几乎为零。</description>
+    </item>
+    <item>
+      <title>精读笔记：NHTSA 分心指南里的 2 秒与 12 秒</title>
+      <link>https://wulinjun007.github.io/linjun-blog/curated/curated-nhtsa-glance-limits</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/curated/curated-nhtsa-glance-limits</guid>
+      <pubDate>Thu, 10 Dec 2026 02:00:00 GMT</pubDate>
+      <description>美国 NHTSA 的视觉-手动分心指南给了两个不可商量的数字：单次视线离开路面不超过 2 秒，单个任务累计不超过 12 秒。</description>
+    </item>
+    <item>
+      <title>一次 IP 合成活动复盘：先把状态和事件列成矩阵</title>
+      <link>https://wulinjun007.github.io/linjun-blog/blog/state-event-matrix</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/blog/state-event-matrix</guid>
+      <pubDate>Tue, 08 Dec 2026 02:00:00 GMT</pubDate>
+      <description>《甄嬛传》× 合成大西瓜这类活动小玩法，规则只有一页，口径却能打出十条冲突。复盘时我用「状态 × 事件」矩阵逐格核对，把每一条口径定案。</description>
+    </item>
+    <item>
+      <title>精读笔记：ciechanow.ski，3D 是用来解释的</title>
+      <link>https://wulinjun007.github.io/linjun-blog/curated/curated-ciechanowski-3d</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/curated/curated-ciechanowski-3d</guid>
+      <pubDate>Sat, 05 Dec 2026 02:00:00 GMT</pubDate>
+      <description>Bartosz Ciechanowski 的交互式长文让 3D 承担解释任务：每个模型都能拖动、旋转、调参。它是我 TOP20 基准里的第一名（71 分）。</description>
+    </item>
+    <item>
+      <title>精读笔记：Karpathy 的个人站，为什么「购买指数」最高</title>
+      <link>https://wulinjun007.github.io/linjun-blog/curated/curated-karpathy-site</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/curated/curated-karpathy-site</guid>
+      <pubDate>Wed, 02 Dec 2026 02:00:00 GMT</pubDate>
+      <description>一个几乎没有任何装饰的个人站，在我的作品集逆向工程里拿到最高的购买指数（96 分）。它靠的是履历、文章和项目本身，而不是视觉。</description>
+    </item>
+    <item>
+      <title>看了 474 个作品集之后：写决策比晒成品值钱</title>
+      <link>https://wulinjun007.github.io/linjun-blog/blog/portfolio-decision-writing</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/blog/portfolio-decision-writing</guid>
+      <pubDate>Sat, 28 Nov 2026 02:00:00 GMT</pubDate>
+      <description>从 474 个存活的作品集网站，八问快筛到 100 个，精读 20 个，提炼出 10 个母版。结论很稳定：思考链的还原度和总分强相关，纯晒成品的站很难过 70 分。</description>
+    </item>
+    <item>
+      <title>精读笔记：Riot 怎么定义 UX 设计师的职级</title>
+      <link>https://wulinjun007.github.io/linjun-blog/curated/curated-riot-ux-roles</link>
+      <guid>https://wulinjun007.github.io/linjun-blog/curated/curated-riot-ux-roles</guid>
+      <pubDate>Fri, 20 Nov 2026 02:00:00 GMT</pubDate>
+      <description>Riot 的 UX 团队把每个职级写成一句话：Senior 在做「一个大的系统或功能」，Principal 在做「系统的系统」，并且要能改变玩家行为。</description>
+    </item>
+  </channel>
+</rss>
