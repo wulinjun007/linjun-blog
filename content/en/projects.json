@@ -261,5 +261,21 @@
     "repoUrl": "https://github.com/wulinjun007/china-ev-sites-study",
     "external": true,
     "cta": "Open the atlas"
+  },
+  {
+    "id": "pixso-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Pixso homepage · 1:1 replica",
+    "tagline": "An entire design-collaboration homepage, rebuilt pixel for pixel.",
+    "desc": "All 12 homepage sections with local images and demo videos, plus rebuilt navigation, tabs, accordions and carousels; 16 of 18 desktop slices match the original pixel for pixel.",
+    "problem": "Can a long marketing homepage with video, lazy loading, auto-rotating carousels and responsive layouts be rebuilt truly 1:1, not just 'close enough'?",
+    "solution": "Rebuilt it as a build-free static site using the original structure and stylesheet order, then compared it slice by slice with Playwright under identical conditions, fixing background URL resolution, lazy loading and the mobile chat icon, and adding an offline local customer-service popover.",
+    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "url": "https://wulinjun007.github.io/pixso-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/pixso-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

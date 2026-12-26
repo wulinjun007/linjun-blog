@@ -261,5 +261,21 @@
     "repoUrl": "https://github.com/wulinjun007/china-ev-sites-study",
     "external": true,
     "cta": "打开图鉴"
+  },
+  {
+    "id": "pixso-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Pixso 官网首页 · 1:1 复刻",
+    "tagline": "把一整个设计协作官网，逐像素搬到本地。",
+    "desc": "12 个首页模块、全部图片与演示视频本地化，重写导航、Tab、手风琴与轮播交互；桌面 18 屏中 16 屏与原站逐像素一致。",
+    "problem": "想验证一件事：一个带视频、懒加载、自动轮播和响应式的官网长页面，能不能做到真正 1:1，而不是「看起来差不多」。",
+    "solution": "沿用原站结构与样式顺序，重建为无构建依赖的纯静态站；用 Playwright 同条件逐屏对比，修正背景图路径、懒加载和移动端客服图标位置，并补齐离线可用的本地客服浮层。",
+    "stack": ["1:1 复刻", "静态站点", "Playwright"],
+    "url": "https://wulinjun007.github.io/pixso-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/pixso-homepage-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
