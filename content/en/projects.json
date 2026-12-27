@@ -491,5 +491,26 @@
     "repoUrl": "https://github.com/wulinjun007/muzli-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "pockyt-shop-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Pockyt Shop brands homepage · 1:1 replica",
+    "tagline": "Pockyt Shop's global gift-card storefront, brought into the browser with its 4-column desktop grid, mobile infinite scroll and complete browsing flow.",
+    "desc": "Rebuilt the 4-column desktop brand grid, sticky header, category navigation, region picker and pagination alongside the mobile top bar, hero banner, horizontal category strip, 2-column infinite scroll and bottom tab bar. Added instant search with region grouping, brand detail pages (fixed and range amounts, validation, discount totals, payment methods), sign-in and register, favorites, help centre, modals and Chinese/English switching. All 569 brand records, 391 products and 439 images are localized and work under a GitHub Pages project sub-path.",
+    "problem": "Can a responsive gift-card storefront — 4 columns on desktop, 2 on mobile — keep its layout, assets, interaction flow and complete browsing journey once detached from the live APIs and sign-in system?",
+    "solution": "Kept the original stylesheet system and DOM structure, rebuilding both responsive layouts in vanilla HTML, CSS and JS: category/region filters, pagination, mobile infinite scroll, instant search with grouped results, brand detail pages, favorites, sign-in/register and locale switching. All brand, product, detail and image data were captured locally; relative URLs with a dynamic base support GitHub Pages project sub-paths. Layout and interactions were checked at 1280×720 and 390×844.",
+    "stack": [
+      "1:1 replica",
+      "Static site",
+      "Vanilla JS",
+      "GitHub Pages"
+    ],
+    "url": "https://wulinjun007.github.io/pockyt-shop-replica/",
+    "repoUrl": "https://github.com/wulinjun007/pockyt-shop-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]

@@ -602,5 +602,26 @@
     "repoUrl": "https://github.com/wulinjun007/muzli-homepage-replica",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "pockyt-shop-replica",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Pockyt Shop 品牌首页 · 1:1 复刻",
+    "tagline": "把 Pockyt Shop 全球礼品卡商城的品牌首页，连同桌面 4 列网格、移动端无限加载与完整购卡链路一起搬进浏览器。",
+    "desc": "还原桌面端 4 列品牌卡片网格、吸顶页头、分类导航、地区选择与分页，以及移动端顶部栏、Banner、横向分类条、2 列无限加载和底部 Tab 栏；补全即时搜索与按地区分组、品牌详情（多面额 / 区间面额、金额校验、折扣计算、支付方式）、登录注册、收藏、帮助中心、多类弹窗与中英文切换；569 条品牌数据、391 条商品与 439 张图片全部本地化，并支持 GitHub Pages 子路径。",
+    "problem": "一个桌面 4 列、移动端 2 列的响应式礼品卡商城首页，在脱离原站接口与登录体系后，能否在本地保持同样的版式、素材、交互动线与完整浏览路径？",
+    "solution": "沿用原站样式体系与 DOM 结构，用原生 HTML / CSS / JS 重建桌面与移动两套布局：分类 / 地区 / 分页、移动端无限滚动、即时搜索与分组、品牌详情、收藏、登录注册和中英文切换；抓取并本地化全部品牌、商品、详情与图片数据，以相对路径和动态 base 兼容 GitHub Pages 子路径，并在 1280×720 与 390×844 下逐项核对布局与交互。",
+    "stack": [
+      "1:1 复刻",
+      "静态站点",
+      "原生 JS",
+      "GitHub Pages"
+    ],
+    "url": "https://wulinjun007.github.io/pockyt-shop-replica/",
+    "repoUrl": "https://github.com/wulinjun007/pockyt-shop-replica",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]
