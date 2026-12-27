@@ -690,5 +690,27 @@
     "repoUrl": "https://github.com/wulinjun007/dumate-clone",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "resn-website-clone",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Resn 官网 · 1:1 复刻",
+    "tagline": "把 Resn 的 WebGL 玻璃水滴、Click & Hold 交互、横向作品轮播与 80 个作品项目，整套搬进可离线运行的创意机构官网。",
+    "desc": "完整复刻 Resn 官网单页应用：水滴预加载、玻璃碎片 3D 背景与多套 Click & Hold 交互、Discover 全屏菜单、18 个 Featured 项目的横向拖拽轮播、80 个启用项目的分类筛选、项目详情（图文 / 视频 / 轮播 / 遮罩对比）、About、Contact、Privacy 与本地 Showreel；保留原站前端骨架、Fort 字体、3D 模型、音频与 2,000+ 本地素材，移除第三方统计与 HubSpot，订阅接口改为本地 Node 服务，并适配 GitHub Pages 子路径。",
+    "problem": "一个同时依赖 WebGL 背景、拖拽物理轮播、多套交互和大量定制动效的创意机构官网，脱离原站后还能不能保持同样的视觉、节奏和完整浏览体验？",
+    "solution": "以原站单页应用的页面骨架、编译脚本与数据为基准，本地化 80 个启用项目的图片、字体、音频、模型和压缩版 Showreel；修正模板、视频与资源的相对路径，使站点在本地根路径与 GitHub Pages 子路径下都能运行；移除外部统计、用本地模拟接口替换订阅请求，并用 Playwright 在 1440×900 与 390×844 下验证预加载、菜单、轮播、筛选、项目详情、Showreel、音频与移动端。",
+    "stack": [
+      "1:1 复刻",
+      "WebGL",
+      "原生 JavaScript",
+      "静态站点",
+      "GitHub Pages"
+    ],
+    "url": "https://wulinjun007.github.io/resn-website-clone/",
+    "repoUrl": "https://github.com/wulinjun007/resn-website-clone",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]

@@ -575,5 +575,27 @@
     "repoUrl": "https://github.com/wulinjun007/dumate-clone",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "resn-website-clone",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Resn website · 1:1 replica",
+    "tagline": "Resn's WebGL glass drop, click-and-hold interactions, horizontal work carousel and 80 project case studies, brought together as a self-contained creative agency site.",
+    "desc": "A full recreation of Resn's single-page site: drop preloader, glass-shard WebGL background with multiple click-and-hold interactives, the Discover full-screen menu, a draggable carousel of 18 featured projects, a filterable overview of 80 enabled projects, project case studies (images, videos, carousels, mask comparisons), About, Contact, Privacy and a locally hosted showreel. Kept the original frontend shell, Fort typefaces, 3D models, audio and 2,000+ local assets, removed third-party analytics and HubSpot, replaced the subscribe endpoint with a small local Node service, and made every path work under a GitHub Pages sub-path.",
+    "problem": "Can a creative agency site carried by WebGL atmosphere, physics-based drag navigation, multiple interactive backgrounds and dozens of bespoke animations keep the same look and complete browsing experience once detached from the live site?",
+    "solution": "Used the original single-page shell, compiled scripts and data as the baseline, then localized images, fonts, audio, models and a compressed showreel for all 80 enabled projects. Fixed relative paths for templates, video and assets so the site runs at both a local root and a GitHub Pages sub-path; removed external tracking, swapped the subscribe call for a local mock endpoint, and verified the preloader, menu, carousel, filtering, project pages, showreel, audio and mobile layout with Playwright at 1440×900 and 390×844.",
+    "stack": [
+      "1:1 replica",
+      "WebGL",
+      "Vanilla JavaScript",
+      "Static site",
+      "GitHub Pages"
+    ],
+    "url": "https://wulinjun007.github.io/resn-website-clone/",
+    "repoUrl": "https://github.com/wulinjun007/resn-website-clone",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
