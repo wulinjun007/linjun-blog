@@ -329,388 +329,380 @@
     "id": "aov-rebuild",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 非官方",
-    "name": "Arena of Valor · 同人重构站",
-    "tagline": "用暗色设计体系重做的非官方站。",
-    "desc": "68 位英雄的名册、新闻与赛事档案，一次对官方站功能与暗色设计系统的研究。",
-    "problem": "想练一套完整的暗色设计系统，需要一个信息量足够大的真实样本。",
-    "solution": "参照官方站功能重做的设计研究站：英雄名册可筛选搜索，新闻与赛事归档。",
+    "status": "已上线 · 原创设计观察",
+    "name": "竞技官网的信息架构 · 原创设计观察",
+    "tagline": "英雄、赛事与社区入口的层级设计",
+    "desc": "不复刻游戏官网：从信息架构角度研究英雄、赛事与社区入口如何分流。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "设计系统",
-      "暗色",
-      "设计研究"
+      "原创设计观察",
+      "静态站点",
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/arena-of-valor-rebuild/",
     "repoUrl": "https://github.com/wulinjun007/arena-of-valor-rebuild",
     "external": true,
-    "cta": "打开演示站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "china-ev",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线",
-    "name": "汽车官网图鉴",
-    "tagline": "19 个汽车品牌官网的设计研究。",
-    "desc": "14 个 1:1 前端复刻与 16 组设计规范，Apple 风格的静态研究站。",
-    "problem": "转向汽车 HMI 之前，先要看懂汽车品牌官网是怎么讲产品的。",
-    "solution": "逐站研究并做前端复刻，沉淀成 16 组可对照的设计规范。",
+    "status": "已上线 · 原创设计观察",
+    "name": "汽车官网设计图鉴 · 原创设计观察",
+    "tagline": "19 个品牌的信息架构横向研究（原创文字，无复刻）",
+    "desc": "移除全部品牌复刻与表单后重写：19 个汽车官网首屏、配置器与规格页的信息架构研究。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "汽车",
-      "官网",
-      "设计规范"
+      "原创设计观察",
+      "静态站点",
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/china-ev-sites-study/",
     "repoUrl": "https://github.com/wulinjun007/china-ev-sites-study",
     "external": true,
-    "cta": "打开图鉴"
+    "cta": "打开原创观察站"
   },
   {
     "id": "pixso-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Pixso 官网首页 · 1:1 复刻",
-    "tagline": "把一整个设计协作官网，逐像素搬到本地。",
-    "desc": "12 个首页模块、全部图片与演示视频本地化，重写导航、Tab、手风琴与轮播交互；桌面 18 屏中 16 屏与原站逐像素一致。",
-    "problem": "想验证一件事：一个带视频、懒加载、自动轮播和响应式的官网长页面，能不能做到真正 1:1，而不是「看起来差不多」。",
-    "solution": "沿用原站结构与样式顺序，重建为无构建依赖的纯静态站；用 Playwright 同条件逐屏对比，修正背景图路径、懒加载和移动端客服图标位置，并补齐离线可用的本地客服浮层。",
+    "status": "已上线 · 原创设计观察",
+    "name": "模块化叙事 · 原创设计观察",
+    "tagline": "协作工具官网的十二段内容结构",
+    "desc": "十二个模块如何排成一条路：功能、场景、案例与信任内容的节奏设计。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/pixso-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/pixso-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "opengame-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "OpenGame 官网 · 1:1 复刻",
-    "tagline": "让 Agent 做游戏的开源官网，完整搬进浏览器。",
-    "desc": "还原视频首屏、滚动驱动的 5 段特性区、模板库分类切换与悬停试玩；12 个可玩小游戏模板全部本地化，支持在弹窗里直接游玩、重开与全屏。",
-    "problem": "一个以视频、滚动叙事和可玩 Demo 为核心的 AI 游戏官网，能不能在脱离原站的情况下保持一模一样的版式、节奏与交互？",
-    "solution": "按 1440×900 与 390×844 两套视口逐段对齐原站尺寸，保留原有样式与断点，重建无依赖交互脚本；字体、图片、视频与 12 个游戏模板全部本地化，资源改为相对路径并部署到 GitHub Pages，同时可一键在本地启动。",
+    "status": "已上线 · 原创设计观察",
+    "name": "游戏化首页 · 原创设计观察",
+    "tagline": "模板与试玩如何服务于转化",
+    "desc": "试玩、模板库与游戏类型筛选：游戏化产品官网如何把「好玩」变成转化。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "小游戏模板"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/opengame-replica/",
     "repoUrl": "https://github.com/wulinjun007/opengame-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "protopie-clone",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "ProtoPie 中文官网 · 1:1 复刻",
-    "tagline": "把一款高保真原型工具的中文官网，连编辑器演示一起搬进浏览器。",
-    "desc": "1:1 还原首屏、行业场景、客户证言、功能手风琴、竞品对比与资源画廊；可交互的 ProtoPie 编辑器 5 步新手引导与本地客服浮窗均可直接体验。",
-    "problem": "一个以「高保真交互」为卖点的产品官网，如果复刻只做到静态截图，就等于没有复刻它的核心体验。",
-    "solution": "用纯 HTML / CSS / JavaScript 重建整站结构与滚动渐变：编辑器演示做成可点击的 5 步流程，场景、证言与功能切换全部可操作；将图片、字体和视频全部本地化并把演示视频从 47MB 压缩到 3.3MB，资源改为相对路径后部署到 GitHub Pages。",
+    "status": "已上线 · 原创设计观察",
+    "name": "体验前置 · 原创设计观察",
+    "tagline": "原型工具官网的可交互演示与场景切换",
+    "desc": "让访客先玩一下：可交互编辑器演示、硬件场景切换与客户案例的叙事设计。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "交互演示"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/protopie-clone/",
     "repoUrl": "https://github.com/wulinjun007/protopie-clone",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "mockplus-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "摹客官网首页 · 1:1 复刻",
-    "tagline": "把一整页设计协作官网，连同 5 个演示视频一起搬到本地。",
-    "desc": "还原双 12 活动横幅、下拉导航、四个产品区块、评价轮播与 5 个本地演示视频；桌面整页与原站逐像素一致，移动端完整适配。",
-    "problem": "一个同时包含活动横幅、多级下拉菜单、悬停切换、轮播、视频弹窗和移动端抽屉的长官网，能否不依赖原站做到逐像素一致？",
-    "solution": "以原站结构与样式为基础重建为无构建依赖的纯静态站，将图片、字体、脚本与 5 个演示视频全部本地化，资源改为相对路径并部署到 GitHub Pages；用 Playwright 在 1440×900 与 390×844 下实测 25 项交互与加载检查，并补齐离线可用的本地客服面板。",
+    "status": "已上线 · 原创设计观察",
+    "name": "从工具到平台 · 原创设计观察",
+    "tagline": "设计协作官网的产品层级与导航设计",
+    "desc": "产品矩阵、下拉导航与评价墙：协作工具官网如何把多个产品讲清楚。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/mockplus-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "transparent-textures-black",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Transparent Textures 黑色版 · 1:1 复刻",
-    "tagline": "把 397 个透明纹理的在线纹理库，做成可实时换色、筛选与生成壁纸的黑色版本。",
-    "desc": "完整复刻首页、内联取色器、搜索联想、纹理卡片、CSS 复制与 397 个壁纸生成页；收录 397 张透明纹理，默认黑色阶配色，桌面与移动端布局对齐原站。",
-    "problem": "一个以纹理素材库为核心的网站，复刻难点不在首页排版，而在 397 个纹理页、实时背景预览、取色器和 Canvas 壁纸导出都要真的能用；同时希望把原本斑斓的默认配色换成统一的黑色版本。",
-    "solution": "按原站结构、关键尺寸和断点重建为零依赖纯静态站；逐条采集 397 个纹理的名称、作者、标签与出处，重写取色器、搜索联想、剪贴板复制、懒加载和六种尺寸的壁纸生成；用黑、白、灰重做界面配色，补上原站失效的 white-wall-2.png，并部署到 GitHub Pages。",
+    "status": "已上线 · 原创设计观察",
+    "name": "纹理即氛围 · 原创设计观察",
+    "tagline": "可复用背景纹理的设计方法与克制使用",
+    "desc": "从点阵、纸纹到网格：如何选择、调校与克制地使用背景纹理。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "黑色主题"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/transparent-textures-black/",
     "repoUrl": "https://github.com/wulinjun007/transparent-textures-black",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "lovable-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Lovable 官网首页 · 1:1 复刻",
-    "tagline": "把「一句话生成应用」的 AI 建站平台首页，连同渐变、动效与交互一起搬进浏览器。",
-    "desc": "还原 SVG 渐变 Hero 与视差入场、轮播打字的 AI Composer、Solutions / Resources 大菜单、9 个客户 Logo 轮换、5 个客户故事手风琴、增长图表绘制与彩色光晕 Footer CTA；字体、图片、矢量与图标全部本地化，桌面与移动端完整适配。",
-    "problem": "一个靠视觉氛围、滚动叙事和大量微交互撑起来的 AI 产品首页，脱离原站后还能不能保持同样的质感与节奏？",
-    "solution": "沿用原站 DOM 结构、设计变量与编译样式，重建为无构建依赖的纯静态站：用原生 JS 重写 Composer 输入、下拉菜单、故事手风琴、Logo 轮换、图表入场和自适应页头；将字体、照片、Logo 与内联 SVG 全部本地化，资源改为相对路径并部署到 GitHub Pages，在 390–1920 宽度下用 Playwright 实测加载与交互。",
+    "status": "已上线 · 原创设计观察",
+    "name": "从提示到上线 · 原创设计观察",
+    "tagline": "AI 应用首页的价值阶梯与行动设计",
+    "desc": "把复杂留给产品：价值阶梯、渐进承诺与社区案例如何支撑 AI 应用首页。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/lovable-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/lovable-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "opendesign-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "OpenDesign 中文官网首页 · 1:1 复刻",
-    "tagline": "把一套带 WebGL 首屏与滚动叙事的 AI 创作官网，完整搬进浏览器。",
-    "desc": "还原三页活动轮播与倒计时、吸顶导航、WebGL 雾化首屏、四步滚动叙事、5 类作品展示、开源数据看板、FAQ 与页脚；桌面端 16462px、移动端 11107px 的布局与原站逐项一致。",
-    "problem": "一个同时使用 WebGL 背景、滚动驱动叙事、多段视频、Shadow DOM 活动文案和大量动效的长官网，脱离原站后还能保持 1:1 的版式、节奏与交互吗？",
-    "solution": "保留原站结构与样式顺序，将字体、图片、视频与数据快照全部本地化，移除统计与追踪脚本；重写三页活动横幅并修复子路径下的 CSS 变量与资源解析，再用 Playwright 同条件对比原站与 GitHub Pages 成品，验证 1440px 与 390px 下布局、交互和资源加载均无报错。",
+    "status": "已上线 · 原创设计观察",
+    "name": "首屏作为海报 · 原创设计观察",
+    "tagline": "WebGL 主视觉与滚动章节的平衡",
+    "desc": "WebGL 首屏、滚动缩放与内容章节：实验性主视觉如何不牺牲可读性与性能。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/opendesign-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/opendesign-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "v0-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "v0.app 官网首页 · 1:1 复刻",
-    "tagline": "把 Vercel 的 AI 建站平台首页，连同 9 张 Bento 动效卡片与完整子页面一起复刻到 GitHub Pages。",
-    "desc": "以 React 19 + TypeScript + Vite 重建首页、Templates 悬停下拉、Prompt 输入与模型菜单、6 张模板卡片、9 格 Bento 功能区动效、品牌跑马灯、可拖拽的 Ship mobile sites 视频轮播、CTA 与页脚；同时补齐模板库、模板详情、作者页、定价、企业版、学生计划、iOS、FAQ、文档与 AI Policy 等 8 个子页面，并根据浏览器语言自动切换中文界面。",
-    "problem": "一个由滚动动效、横向拖拽轮播、视频悬停播放和大量本地化素材组成的现代 AI 产品首页，能否在 React 工程里做到桌面与移动端逐屏对齐，同时还能部署在 GitHub Pages 子路径并保持所有深链可用？",
-    "solution": "先同条件采集原站 DOM、设计变量、字体与本地化素材，再用 React + Vite 逐区块重建，Bento 动效由 IntersectionObserver 与 CSS 过渡实现；以 1280×720 与 390×844 的坐标、字号与区块高度核对原站，首页文档高度精确对齐（4839px / 7765px），首屏像素平均差异低于 0.4/255；通过 base 路径、asset() 前缀与 404.html 解决子路径资源与 SPA 深链，最终用 Playwright 回归全部路由与交互。",
+    "status": "已上线 · 原创设计观察",
+    "name": "模板与灵感 · 原创设计观察",
+    "tagline": "AI 生成工具首页的信任构建与示例编排",
+    "desc": "先给成品再讲能力：模板库、示例卡片与信任元素如何组织 AI 生成工具的首页。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
-      "React",
-      "Vite",
-      "Playwright"
+      "原创设计观察",
+      "静态站点",
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/v0-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/v0-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "axure-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Axure RP 官网首页 · 1:1 复刻",
-    "tagline": "把 Axure RP 11 的产品官网，从首屏到页脚逐像素搬进浏览器。",
-    "desc": "还原渐变首屏、产品界面长图、三组功能展示、无代码互动、团队分享、合作伙伴与 CTA；固定导航滚动收缩、下拉菜单、全屏滑出菜单与进场动画均可操作，桌机 / 平板 / 手机三档断点完整适配。",
-    "problem": "一个同时有固定收缩导航、超大产品截图、数据横幅、进场动画和移动端全屏菜单的 SaaS 官网，能否不依赖原站做到 1:1，而不是「看起来差不多」？",
-    "solution": "以原站的结构、字号、间距、断点与图片素材重建为 Vite + 原生 HTML/CSS/JS 静态站：字体、图片与 favicon 全部本地化，并改为相对路径部署到 GitHub Pages；用 Playwright 在 1440 / 1024 / 768 / 390 四档视口核对尺寸与交互，1440 页面高度与原站同为 5900px，关键元素误差在 1px 内。",
+    "status": "已上线 · 原创设计观察",
+    "name": "首页的说服路径 · 原创设计观察",
+    "tagline": "原型工具的以任务为中心的信息设计",
+    "desc": "按任务而不是功能分组：长图工作流、证据与价格如何组成专业工具的首页。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/axure-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/axure-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "framer-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Framer 官网首页 · 1:1 复刻",
-    "tagline": "把 AI 建站平台 Framer 的整页官网，连同演示视频、滚动联动的 Agents 面板与平台功能区一起搬进浏览器。",
-    "desc": "还原固定顶栏与三组大菜单、Hero 21 秒演示视频、客户 Logo 墙、画布编辑器预览、Design / CMS / Code 三张功能卡片及随滚动切换的吸顶 AI 面板、MCP 终端区、Bento 平台网格、双行站点循环画廊、客户故事轮播、Marketplace 与底部 Prompt CTA；桌面 1440px 文档高度 12438px 与原站一致，字体、图片、视频与标志全部本地化并适配移动端。",
-    "problem": "一个包含长页滚动叙事、吸顶交互面板、循环画廊、可输入 Prompt 框和大量界面演示的 AI 建站官网，脱离原站与第三方脚本后，能否只靠本地静态资源保持同样的版式、节奏与交互？",
-    "solution": "以原生 HTML / CSS / JavaScript 重建全部板块，逐项对照原站核对 1440px 下 10 个板块的高度、间距与换行，并补充 1280 / 1024 / 768 / 390 断点；用 JS 重写三组大菜单、随滚动在 Design / CMS / Code 间切换的 Agents 面板、视频播放控制、Prompt 打字机与建议词条、MCP 复制、语言菜单和 Cookie 持久化；将全部界面素材、Logo、字体与 2.3MB 演示视频本地化，部署到 GitHub Pages 并用 Playwright 验证无报错、无失败请求与移动端无横向溢出。",
+    "status": "已上线 · 原创设计观察",
+    "name": "动效即语言 · 原创设计观察",
+    "tagline": "网站构建器首页的滚动节奏与画面编排",
+    "desc": "滚动驱动的分层、动效叙事与性能取舍：构建器类首页的动效设计研究。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/framer-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/framer-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "bolt-new-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Bolt.new 官网首页 · 1:1 复刻",
-    "tagline": "把 Bolt.new「用一句话构建应用」的首页，连同打字机 Prompt、完整登录弹窗与动态展示区一起搬进浏览器。",
-    "desc": "还原动态渐变 Hero 与颗粒、循环打字机占位、可编辑多行 Prompt、Plan / Generate plan 切换、附件与 Enhance 菜单、Standard / Max 模型轮播、四套设计系统同步轮播、首屏与页脚画布动效、Solutions / Resources 大菜单、移动端抽屉与完整登录 / 注册弹窗；保留线上 DOM 与编译样式，用 Vite + 原生 JS 重建交互，字体与全部素材本地化，支持 GitHub Pages 子路径。",
-    "problem": "一个靠渐变氛围、AI Prompt 与大量细节动效撑起来的 AI 建站首页，脱离原站后还能不能保持同样的视觉、输入体验与完整交互？",
-    "solution": "沿用抓取的线上首页 DOM、设计变量与编译样式，以 Vite 静态构建和原生 JS 模块逐项补齐状态与交互：Prompt 编辑器、Plan 模式、加号菜单、类型单选、模型与设计系统轮播、登录闭环、导航大菜单、移动端抽屉、颗粒与流光画布及 Logo 拖拽；资源改为相对路径，并在 GitHub Pages 子路径下用 Chromium 1440×900 / 390×844 实测无失败请求与横向溢出。",
+    "status": "已上线 · 原创设计观察",
+    "name": "一句话到产品 · 原创设计观察",
+    "tagline": "AI 构建器首页的演示叙事与行动路径",
+    "desc": "把 AI 能力变成一句可想象的结果：首屏演示、打字机叙事与注册坡度的设计研究。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
-      "Vite",
+      "原创设计观察",
       "静态站点",
-      "Chromium"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/bolt-new-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "muzli-homepage-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Muzli 中文官网首页 · 1:1 复刻",
-    "tagline": "把设计师每天打开的设计灵感首页，连同滚动作品墙与登录弹窗一起搬进浏览器。",
-    "desc": "还原顶部固定导航、Muzli PRO 徽标、6 项产品下拉菜单、首屏标题与 Chrome 安装 CTA、180 秒循环滚动的灵感瀑布流、4 个功能介绍区块、全屏 CTA、8 个品牌 Logo、4 条五星评价、完整页脚与 16 种语言切换；补齐移动端侧滑菜单、登录 / 注册弹窗、瀑布流安装跳转与 Cookie 同意弹窗，字体、图标和图片全部本地化。",
-    "problem": "一个靠品牌排版、自动滚动的视觉作品墙和多层交互（产品下拉、登录弹窗、移动端抽屉、Cookie 同意）共同撑起来的设计灵感官网，脱离原站后还能不能保持逐像素一致的视觉与完整体验？",
-    "solution": "沿用原站 DOM 结构、编译样式与断点，将 Tailwind 样式、组件 CSS、icomoon 图标字体、Instrument Serif / Poppins 字体与全部图片本地化；用原生 JS 重写产品下拉、移动端抽屉、带 ?auth=signin 的登录弹窗、瀑布流跳转与 CookieConsent 2.8.9 弹窗。在 1280×720 下与原站逐屏对比，首屏、功能区、CTA、评价区与页脚的静态画面达到像素级一致，平均差异低于 0.01/255；资源改为相对路径并部署到 GitHub Pages。",
+    "status": "已上线 · 原创设计观察",
+    "name": "灵感瀑布流 · 原创设计观察",
+    "tagline": "设计媒体首页的浏览节奏与信息密度",
+    "desc": "无限瀑布流的密度、来源标注与订阅入口：设计灵感类产品的首页研究。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/muzli-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/muzli-homepage-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "pockyt-shop-replica",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Pockyt Shop 品牌首页 · 1:1 复刻",
-    "tagline": "把 Pockyt Shop 全球礼品卡商城的品牌首页，连同桌面 4 列网格、移动端无限加载与完整购卡链路一起搬进浏览器。",
-    "desc": "还原桌面端 4 列品牌卡片网格、吸顶页头、分类导航、地区选择与分页，以及移动端顶部栏、Banner、横向分类条、2 列无限加载和底部 Tab 栏；补全即时搜索与按地区分组、品牌详情（多面额 / 区间面额、金额校验、折扣计算、支付方式）、登录注册、收藏、帮助中心、多类弹窗与中英文切换；569 条品牌数据、391 条商品与 439 张图片全部本地化，并支持 GitHub Pages 子路径。",
-    "problem": "一个桌面 4 列、移动端 2 列的响应式礼品卡商城首页，在脱离原站接口与登录体系后，能否在本地保持同样的版式、素材、交互动线与完整浏览路径？",
-    "solution": "沿用原站样式体系与 DOM 结构，用原生 HTML / CSS / JS 重建桌面与移动两套布局：分类 / 地区 / 分页、移动端无限滚动、即时搜索与分组、品牌详情、收藏、登录注册和中英文切换；抓取并本地化全部品牌、商品、详情与图片数据，以相对路径和动态 base 兼容 GitHub Pages 子路径，并在 1280×720 与 390×844 下逐项核对布局与交互。",
+    "status": "已上线 · 原创设计观察",
+    "name": "礼品卡商城的货架逻辑 · 原创设计观察",
+    "tagline": "商品网格、地区筛选与信任信息的编排",
+    "desc": "商城首页不是展示全部，而是让下一屏更容易选择：网格、筛选与信任信息研究。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "原生 JS",
-      "GitHub Pages"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/pockyt-shop-replica/",
     "repoUrl": "https://github.com/wulinjun007/pockyt-shop-replica",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "nothing-homepage-clone",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Nothing US 官网首页 · 1:1 复刻",
-    "tagline": "把 Nothing 美国官网的点阵背景、毛玻璃顶栏与整页产品叙事，连同三段品牌影片和完整交互一起搬进浏览器。",
-    "desc": "还原完整 11 个首页区块：首屏产品影片、分类四宫格、Headphone (1) Pro 全屏大图、NYC 对谈、Make it yours 拼贴、V 品牌大使影片、CMF 音箱、Charli xcx 续航测试影片与故事、购买理由、订阅表单和页脚；自托管 NType82 / Ndot / Geist / Geist Mono 原站字体、20 张图片与 3 段本地 MP4 视频，桌面 1440px 文档高度 8467px、移动 390px 高度 7498px 均与原站一致。",
-    "problem": "一个靠定制字体、点阵叠层、毛玻璃导航与多段品牌影片撑起来的消费电子官网首页，脱离原站脚本后还能不能保持同样的版式、节奏与完整交互？",
-    "solution": "沿用抓取的原站 DOM 结构与编译样式，逐区块把 Mux 播放器替换为本地 MP4、将 Sanity / Shopify 图片与字体全部本地化，并用原生 JS 重建公告条轮播、滚动隐藏顶栏、Audio / Phones 悬浮大菜单、购物车抽屉、移动端二级菜单、Charli 影片悬停控件、订阅表单校验与页脚 Ship to / Language / Consent 弹层；用 Playwright 在 1440×1000、390×844 及 320–1920px 断点实测，零外部请求、零控制台报错、无横向溢出。",
+    "status": "已上线 · 原创设计观察",
+    "name": "点阵、透明与光 · 原创设计观察",
+    "tagline": "暗色产品页的视觉语法与信息对比",
+    "desc": "暗色不是黑底白字：点阵、半透明层与克制的高亮如何建立秩序。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "原生 JS",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/nothing-homepage-clone/",
     "repoUrl": "https://github.com/wulinjun007/nothing-homepage-clone",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "pockyt-shop-clone",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Pockyt Shop 商城全站 · 1:1 复刻",
-    "tagline": "把 Pockyt Shop 全球礼品卡商城从品牌首页、搜索、详情到卡包与个人中心，用 Vite + 原生 JS 完整重建。",
-    "desc": "还原桌面端吸顶页头、搜索、分类导航、地区选择、防诈骗滚动横幅、4 列品牌网格与分页，以及移动端渐变头部、公告 Banner、横向分类条、2 列无限加载和底部 Tabbar；补全即时搜索、移动端分组搜索与历史记录、品牌详情（面额 / 区间面额、金额校验、渠道折扣、支付方式展开）、收藏、登录注册、帮助中心、条款 / 隐私页与多种弹窗，并支持中英文切换。283 个可购品牌、290+ 品牌图片与全部文案、样式资源本地化，使用相对路径适配 GitHub Pages 子路径。",
-    "problem": "一个同时拥有桌面 4 列与移动端 2 列两套版式的礼品卡商城，脱离原站接口与登录体系后，能否保持首屏逐像素一致，并把筛选、搜索、详情购卡与个人中心整条链路跑通？",
-    "solution": "沿用原站 Taro rem 适配、样式与 DOM 结构，以 Vite + 原生 JS 重建路由、状态和事件委托：分类 / 地区筛选、分页、移动端无限滚动、桌面内联搜索与移动端分组搜索、详情面额与渠道折扣计算、登录 / 注册拦截和收藏持久化；品牌、商品、文案与图片全部抓取到本地。1280 桌面与 390 移动首页与原站截图逐像素对比，平均通道差分别为 0.79/255 与 0.68/255；相对资源路径在 GitHub Pages 子路径实测无失败请求。",
+    "status": "已上线 · 原创设计观察",
+    "name": "从浏览到选择 · 原创设计观察",
+    "tagline": "商城筛选、搜索与详情路径的信息层级",
+    "desc": "搜索框、筛选器与详情页如何接力回答用户的问题，减少每一步的犹豫。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
-      "Vite",
-      "原生 JS",
-      "GitHub Pages"
+      "原创设计观察",
+      "静态站点",
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
     "repoUrl": "https://github.com/wulinjun007/pockyt-shop-clone",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "dumate-clone",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "百度搭子 DuMate 官网 · 1:1 复刻",
-    "tagline": "把百度搭子 DuMate 官网的首页、实践案例列表与下载页整站搬进浏览器，图片、脚本与 53 秒产品视频全部本地化。",
-    "desc": "复刻「真干活，用搭子」首屏与悬浮气泡、场景落地、智能执行三卡片、53 秒产品视频、企业版产品全景图、个人版 / 企业版价格方案、生态合作、合作伙伴 Logo 墙与文档卡片，并补齐实践案例瀑布流与独立下载页；保留原站预渲染 DOM、编译样式与交互脚本，全部图片、SVG、视频和 520 个案例封面下载到本地，统计脚本改写为本地占位像素，不依赖原站 CDN 与后端。",
-    "problem": "一个由预渲染 React 页面、长页滚动、视频、多组切换面板，以及独立案例列表页与下载页组成的官网，脱离原站 CDN 和后端后，能否保持逐屏视觉与完整交互，并部署到 GitHub Pages 子路径？",
-    "solution": "保留原站 SSR DOM、编译 CSS/JS 与全部媒体素材，改写为本地路径并禁用统计脚本；案例页在本地由 Python 服务提供分页接口，发布时构建脚本统一加上 /dumate-clone/ 子路径前缀，并把接口替换为读取静态 JSON 在浏览器内筛选分页。用 Playwright 对照线上验证：首页桌面 9629px 与移动 8484px 高度一致，整页像素差异约 1.4% 与 0.5%（均为轮播、悬浮气泡等动态元素），下载页逐像素一致，场景切换、视频播放、价格方案 / 案例筛选与全部分页正常。",
+    "status": "已上线 · 原创设计观察",
+    "name": "场景化价值表达 · 原创设计观察",
+    "tagline": "中文 AI 助手官网如何把能力翻译成任务",
+    "desc": "先说任务再说模型：中文 AI 助手首页的场景表达、下载页与案例设计。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
+      "原创设计观察",
       "静态站点",
-      "GitHub Pages",
-      "Playwright"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/dumate-clone/",
     "repoUrl": "https://github.com/wulinjun007/dumate-clone",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   },
   {
     "id": "resn-website-clone",
     "category": "experiment",
     "categoryLabel": "交互实验",
-    "status": "已上线 · 学习复刻",
-    "name": "Resn 官网 · 1:1 复刻",
-    "tagline": "把 Resn 的 WebGL 玻璃水滴、Click & Hold 交互、横向作品轮播与 80 个作品项目，整套搬进可离线运行的创意机构官网。",
-    "desc": "完整复刻 Resn 官网单页应用：水滴预加载、玻璃碎片 3D 背景与多套 Click & Hold 交互、Discover 全屏菜单、18 个 Featured 项目的横向拖拽轮播、80 个启用项目的分类筛选、项目详情（图文 / 视频 / 轮播 / 遮罩对比）、About、Contact、Privacy 与本地 Showreel；保留原站前端骨架、Fort 字体、3D 模型、音频与 2,000+ 本地素材，移除第三方统计与 HubSpot，订阅接口改为本地 Node 服务，并适配 GitHub Pages 子路径。",
-    "problem": "一个同时依赖 WebGL 背景、拖拽物理轮播、多套交互和大量定制动效的创意机构官网，脱离原站后还能不能保持同样的视觉、节奏和完整浏览体验？",
-    "solution": "以原站单页应用的页面骨架、编译脚本与数据为基准，本地化 80 个启用项目的图片、字体、音频、模型和压缩版 Showreel；修正模板、视频与资源的相对路径，使站点在本地根路径与 GitHub Pages 子路径下都能运行；移除外部统计、用本地模拟接口替换订阅请求，并用 Playwright 在 1440×900 与 390×844 下验证预加载、菜单、轮播、筛选、项目详情、Showreel、音频与移动端。",
+    "status": "已上线 · 原创设计观察",
+    "name": "实验性创意机构官网 · 原创设计观察",
+    "tagline": "WebGL 视觉、驻留交互与作品叙事",
+    "desc": "WebGL 玻璃质感、点击驻留与横向作品轮播：创意机构如何让官网本身成为作品。",
+    "problem": "想用一页内容把这类产品的界面方法讲清楚，同时彻底避免品牌素材、登录、支付与表单元素。",
+    "solution": "重写为原创设计观察站：3 篇观察笔记 + 1 个纯前端交互样本；无品牌素材、无输入框、无外链资源、无数据上传。",
     "stack": [
-      "1:1 复刻",
-      "WebGL",
-      "原生 JavaScript",
+      "原创设计观察",
       "静态站点",
-      "GitHub Pages"
+      "零外部依赖"
     ],
     "url": "https://wulinjun007.github.io/resn-website-clone/",
     "repoUrl": "https://github.com/wulinjun007/resn-website-clone",
     "external": true,
-    "cta": "打开复刻站"
+    "cta": "打开原创观察站"
   }
 ]

@@ -9,7 +9,11 @@
     "desc": "Personally owned interaction for the core main flow: ranked, peak rank, party rooms, BP and non-BP drafting, loading, results, onboarding, and returning players.",
     "problem": "AoV’s youth-oriented upgrade: the core systems’ main-flow interaction had to be redesigned as a whole—many entries, many states, every change aligned with the other systems.",
     "solution": "Owned the main-flow interaction above; took drafting apart as modes × permissions × dimensions, and fed the shared component library and guidelines used by 30+ interaction designers.",
-    "stack": ["Main flow", "Drafting", "Component library"],
+    "stack": [
+      "Main flow",
+      "Drafting",
+      "Component library"
+    ],
     "url": "/blog/draft-flow-permissions",
     "cta": "Read the drafting retrospective"
   },
@@ -23,7 +27,11 @@
     "desc": "Designed the event’s interaction, then used a state-by-event matrix in the retrospective to check every rule interpretation and fallback cell by cell.",
     "problem": "One page of rules, ten conflicting interpretations; disconnects, duplicate claims, and accidental save deletion each needed a defined outcome.",
     "solution": "Designed the event interaction; in the retrospective put the design doc, review notes, and the real record side by side, settled each interpretation, and added exception and idempotency rules.",
-    "stack": ["Live event", "State design", "Retrospective"],
+    "stack": [
+      "Live event",
+      "State design",
+      "Retrospective"
+    ],
     "url": "/blog/state-event-matrix",
     "cta": "Read the method"
   },
@@ -37,7 +45,11 @@
     "desc": "Designed the social flow: the entry and invitation, the two-sided state timeline, a constrained fallback when nobody answers, and reuniting across pages.",
     "problem": "The invite lands when the other player is offline, the two states disagree, or both sit on different pages—every step of finding a teammate can break.",
     "solution": "Mapped the state timeline for inviter and invitee, designed a constrained fallback for unanswered invites, and opened a room-reunion path across pages.",
-    "stack": ["Casual mode", "Social flow", "State timeline"],
+    "stack": [
+      "Casual mode",
+      "Social flow",
+      "State timeline"
+    ],
     "url": "https://portfolio-3d.tianminfenggetujian007.com/",
     "external": true,
     "cta": "View the portfolio"
@@ -52,7 +64,11 @@
     "desc": "Designed interaction for Honor of Kings’ live-stream interaction and one-tap join.",
     "problem": "The interaction has to cross the streaming platform, the game, and several roles at once—one layer more than a normal mode.",
     "solution": "Took the paths apart by role; every page of the case marks its evidence grade (A–D) and never draws material still to be collected as finished.",
-    "stack": ["Casual mode", "Live streaming", "Multi-role state"],
+    "stack": [
+      "Casual mode",
+      "Live streaming",
+      "Multi-role state"
+    ],
     "url": "https://portfolio-3d.tianminfenggetujian007.com/",
     "external": true,
     "cta": "View the portfolio"
@@ -67,7 +83,11 @@
     "desc": "Designed the interaction for the Lingbao auction event, mapping its paths as branching flow trees.",
     "problem": "An auction has many branches; players must always know which step they are on and where the next one leads.",
     "solution": "Split the event into an eight-page narrative and matching state-branch diagrams, checking each line as verified or to be filled.",
-    "stack": ["Live event", "Auction", "Branching flows"],
+    "stack": [
+      "Live event",
+      "Auction",
+      "Branching flows"
+    ],
     "url": "https://portfolio-3d.tianminfenggetujian007.com/",
     "external": true,
     "cta": "View the portfolio"
@@ -82,7 +102,11 @@
     "desc": "Owned event interaction plus multilingual and RTL acceptance across 16 countries, including Southeast Asia, Thailand, Vietnam, Indonesia, and the Arab region.",
     "problem": "One event framework had to fit different languages, right-to-left layouts, and each region’s festivals.",
     "solution": "Brought multilingual and RTL into acceptance at the design stage; after launch, the Seven-Color Rabbit event took activity from the millions to over ten million.",
-    "stack": ["Overseas", "RTL", "Localization"],
+    "stack": [
+      "Overseas",
+      "RTL",
+      "Localization"
+    ],
     "url": "https://portfolio-3d.tianminfenggetujian007.com/",
     "external": true,
     "cta": "View the portfolio"
@@ -97,7 +121,11 @@
     "desc": "80 HMI patterns, 17 AI-agent stages, and global references, organized by scenario into a searchable library.",
     "problem": "Coming from games into cockpits, the first thing you need is a map of which interaction patterns exist there.",
     "solution": "A self-built static knowledge site: patterns grouped by scenario, each with global references attached.",
-    "stack": ["HMI", "Patterns", "AI agents"],
+    "stack": [
+      "HMI",
+      "Patterns",
+      "AI agents"
+    ],
     "url": "https://wulinjun007.github.io/hmi-pattern-library/",
     "repoUrl": "https://github.com/wulinjun007/hmi-pattern-library",
     "external": true,
@@ -113,7 +141,10 @@
     "desc": "Interaction experiments, game cases, and review tools—what I know about MOBA and competitive flows, organized for lookup.",
     "problem": "Game-interaction know-how mostly sits in retrospective documents and is found from memory.",
     "solution": "A self-built knowledge site organized as player intent → system feedback, with experiments and review tools.",
-    "stack": ["Game UX", "Knowledge base"],
+    "stack": [
+      "Game UX",
+      "Knowledge base"
+    ],
     "url": "https://wulinjun007.github.io/game-interaction-atlas/",
     "repoUrl": "https://github.com/wulinjun007/game-interaction-atlas",
     "external": true,
@@ -129,7 +160,11 @@
     "desc": "23 game scenarios, 18 HMI domains, with global references and open-source guides—answering what someone from games brings to a cockpit.",
     "problem": "Between game interaction and cockpit HMI there was no chart of which capabilities transfer directly.",
     "solution": "A self-built transfer map: game scenarios paired with HMI domains, each with references and open-source projects.",
-    "stack": ["Game UX", "HMI", "Capability transfer"],
+    "stack": [
+      "Game UX",
+      "HMI",
+      "Capability transfer"
+    ],
     "url": "https://wulinjun007.github.io/game-ux-hmi-atlas/",
     "repoUrl": "https://github.com/wulinjun007/game-ux-hmi-atlas",
     "external": true,
@@ -145,7 +180,10 @@
     "desc": "Built around Chongqing’s “33618” modern-manufacturing clusters: 407 scenarios and 142 roles, decomposed.",
     "problem": "To judge which products are worth building in an industry, you first need to know where the problems are.",
     "solution": "A self-built static site: scenarios and roles drill down layer by layer, each layer searchable.",
-    "stack": ["Industry research", "Problem space"],
+    "stack": [
+      "Industry research",
+      "Problem space"
+    ],
     "url": "https://wulinjun007.github.io/industry-problem-atlas/",
     "repoUrl": "https://github.com/wulinjun007/industry-problem-atlas",
     "external": true,
@@ -161,7 +199,11 @@
     "desc": "Four views and token parsing; exports CSS, Tailwind, DTCG, and AI diffs. A zero-dependency static site.",
     "problem": "Design-system rules sit in documents that neither developers nor AI can read directly.",
     "solution": "A self-built workbench that parses DESIGN.md into four views and exports engineering-ready formats.",
-    "stack": ["Design system", "DESIGN.md", "Tokens"],
+    "stack": [
+      "Design system",
+      "DESIGN.md",
+      "Tokens"
+    ],
     "url": "https://design-md-workbench.netlify.app/",
     "external": true,
     "cta": "Open the workbench"
@@ -176,7 +218,10 @@
     "desc": "200 from China, 200 international, and 169 picks; searches 18,802 GitHub repositories and generates AI design briefs.",
     "problem": "Finding design-system references meant hopping among dozens of sites at home and abroad.",
     "solution": "A self-built index: unified search, filters by region and type, and design briefs exported directly.",
-    "stack": ["Design system", "Index"],
+    "stack": [
+      "Design system",
+      "Index"
+    ],
     "url": "https://wulinjun007.github.io/form-design-index/",
     "repoUrl": "https://github.com/wulinjun007/form-design-index",
     "external": true,
@@ -192,7 +237,11 @@
     "desc": "A map of robotics companies arranged by environmental control and judgment density—the base map for my move from games into robot interaction.",
     "problem": "Opportunities in robot interaction are scattered across many scenarios and need one coordinate system.",
     "solution": "A self-built atlas that positions each scenario on environmental control × judgment density.",
-    "stack": ["Robotics", "Research", "Atlas"],
+    "stack": [
+      "Robotics",
+      "Research",
+      "Atlas"
+    ],
     "url": "https://wulinjun007.github.io/robotics-atlas/",
     "repoUrl": "https://github.com/wulinjun007/robotics-atlas",
     "external": true,
@@ -208,7 +257,11 @@
     "desc": "500 visual references turned into previewable texture swatches: 204 direct websites and 296 discovery entries, organised across 9 visual families and 77 procedural recipes; open any entry for a live Canvas texture, recipe notes, a five-colour palette and CSS.",
     "problem": "Studying a site's material feel meant opening every link — and the style-discovery entries were just text.",
     "solution": "A custom Canvas 2D engine and static atlas: a dedicated swatch for every entry plus pauseable live textures, search, family filters, random walk, deep links and copyable CSS palettes.",
-    "stack": ["Live texture", "Visual atlas", "Web index"],
+    "stack": [
+      "Live texture",
+      "Visual atlas",
+      "Web index"
+    ],
     "url": "https://wulinjun007.github.io/texture-atlas/",
     "repoUrl": "https://github.com/wulinjun007/texture-atlas",
     "external": true,
@@ -224,7 +277,10 @@
     "desc": "Portfolio motion, interaction, responsive design, and open-source tools—collected to test the claim that motion is an explanation tool.",
     "problem": "In portfolios, which 3D and motion explain something, and which are only decoration?",
     "solution": "An Apple-inspired static atlas; every case notes what its motion explains.",
-    "stack": ["Motion", "Portfolio"],
+    "stack": [
+      "Motion",
+      "Portfolio"
+    ],
     "url": "https://wulinjun007.github.io/folio-motion-atlas/",
     "repoUrl": "https://github.com/wulinjun007/folio-motion-atlas",
     "external": true,
@@ -240,7 +296,10 @@
     "desc": "One portrait, many comic styles—a bench for comparing how the styles differ.",
     "problem": "Wanting a comic-style avatar for a personal site: how do you see the result first?",
     "solution": "A front-end-only lab page that puts several styles of one portrait side by side.",
-    "stack": ["Avatar", "Style comparison"],
+    "stack": [
+      "Avatar",
+      "Style comparison"
+    ],
     "url": "https://wulinjun007.github.io/portrait-lab/",
     "repoUrl": "https://github.com/wulinjun007/portrait-lab",
     "external": true,
@@ -250,352 +309,380 @@
     "id": "aov-rebuild",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · unofficial",
-    "name": "Arena of Valor · fan rebuild",
-    "tagline": "An unofficial site rebuilt in a dark design system.",
-    "desc": "A 68-hero roster, news, and esports archives—a study of the official site’s features and of a dark design system.",
-    "problem": "Practicing a complete dark design system needs a real sample with enough information in it.",
-    "solution": "A design-study site rebuilt from the official site’s features: a filterable, searchable hero roster plus news and esports archives.",
-    "stack": ["Design system", "Dark UI", "Design study"],
+    "status": "Live · Original design notes",
+    "name": "竞技官网的信息架构 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/arena-of-valor-rebuild/",
     "repoUrl": "https://github.com/wulinjun007/arena-of-valor-rebuild",
     "external": true,
-    "cta": "Open the study site"
+    "cta": "Open the design notes"
   },
   {
     "id": "china-ev",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live",
-    "name": "Auto brand-site atlas",
-    "tagline": "A design study of 19 auto-brand websites.",
-    "desc": "14 one-to-one front-end rebuilds and 16 sets of design specs, in an Apple-inspired static study site.",
-    "problem": "Before moving into automotive HMI, I needed to understand how car brands talk about products on their sites.",
-    "solution": "Studied each site and rebuilt it on the front end, distilling 16 comparable sets of design specs.",
-    "stack": ["Automotive", "Brand sites", "Design specs"],
+    "status": "Live · Original design notes",
+    "name": "汽车官网设计图鉴 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/china-ev-sites-study/",
     "repoUrl": "https://github.com/wulinjun007/china-ev-sites-study",
     "external": true,
-    "cta": "Open the atlas"
+    "cta": "Open the design notes"
   },
   {
     "id": "pixso-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Pixso homepage · 1:1 replica",
-    "tagline": "An entire design-collaboration homepage, rebuilt pixel for pixel.",
-    "desc": "All 12 homepage sections with local images and demo videos, plus rebuilt navigation, tabs, accordions and carousels; 16 of 18 desktop slices match the original pixel for pixel.",
-    "problem": "Can a long marketing homepage with video, lazy loading, auto-rotating carousels and responsive layouts be rebuilt truly 1:1, not just 'close enough'?",
-    "solution": "Rebuilt it as a build-free static site using the original structure and stylesheet order, then compared it slice by slice with Playwright under identical conditions, fixing background URL resolution, lazy loading and the mobile chat icon, and adding an offline local customer-service popover.",
-    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "status": "Live · Original design notes",
+    "name": "模块化叙事 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/pixso-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/pixso-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "opengame-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "OpenGame homepage · 1:1 replica",
-    "tagline": "An open-source game-making homepage, rebuilt in the browser.",
-    "desc": "Video hero, a scroll-driven five-part feature band, category tabs and hover-to-play cards; all 12 playable game templates run locally in a modal with restart and fullscreen.",
-    "problem": "Can an AI game-creation homepage built around video, scroll storytelling and playable demos keep the exact layout, pacing and interactions without depending on the original site?",
-    "solution": "Aligned every section against the original at 1440×900 and 390×844, kept the original styles and breakpoints, and rebuilt the interactions without dependencies. All fonts, images, videos and 12 game templates were localized, switched to relative paths, and deployed to GitHub Pages as a self-contained static site.",
-    "stack": ["1:1 replica", "Static site", "Playable templates"],
+    "status": "Live · Original design notes",
+    "name": "游戏化首页 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/opengame-replica/",
     "repoUrl": "https://github.com/wulinjun007/opengame-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "protopie-clone",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "ProtoPie zh-CN homepage · 1:1 replica",
-    "tagline": "A high-fidelity prototyping homepage, rebuilt together with its interactive editor demo.",
-    "desc": "The hero, industry use cases, customer stories, feature accordion, comparison chart and resource gallery are rebuilt 1:1 — including a clickable five-step ProtoPie editor walkthrough and a local support widget.",
-    "problem": "A product site whose whole pitch is high-fidelity interaction isn't really copied if the rebuild stops at static screenshots.",
-    "solution": "Rebuilt the full page and scroll-driven color shifts in plain HTML, CSS and JavaScript. The editor demo became a working five-step walkthrough, every tab and carousel stays interactive, and all images, fonts and videos were localized and compressed from 47MB to 3.3MB before deploying to GitHub Pages.",
-    "stack": ["1:1 replica", "Static site", "Interactive demo"],
+    "status": "Live · Original design notes",
+    "name": "体验前置 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/protopie-clone/",
     "repoUrl": "https://github.com/wulinjun007/protopie-clone",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "mockplus-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Mockplus homepage · 1:1 replica",
-    "tagline": "An entire design-collaboration homepage, moved locally with all five demo videos.",
-    "desc": "Rebuilt the Double 12 promo banner, dropdown navigation, four product sections, testimonial carousel and five local demo videos; the desktop page matches the original pixel for pixel, with full mobile support.",
-    "problem": "Can a long marketing homepage with a promo banner, multi-level dropdowns, hover tabs, carousels, video modals and a mobile drawer match the original pixel for pixel without depending on the live site?",
-    "solution": "Rebuilt it as a build-free static site from the original structure and styles, localized all images, fonts, scripts and five demo videos, switched to relative paths and deployed to GitHub Pages. Verified 25 interaction and loading checks with Playwright at 1440×900 and 390×844, and added an offline customer-service panel.",
+    "status": "Live · Original design notes",
+    "name": "从工具到平台 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
+      "Original design notes",
       "Static site",
-      "Playwright"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/mockplus-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "transparent-textures-black",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Transparent Textures · Black Edition 1:1 replica",
-    "tagline": "A 397-texture online library rebuilt as a monochrome black edition with live tinting, filtering and wallpaper export.",
-    "desc": "Recreates the homepage, inline colour picker, tag autocomplete, pattern cards, CSS copy and all 397 wallpaper pages, with 397 transparent textures, a black-scale default palette and layouts aligned with the original on desktop and mobile.",
-    "problem": "The hard part of an online texture library isn't the homepage layout, but making all 397 texture pages, live background previews, the colour picker and canvas wallpaper export actually work — while turning the original's vivid default palette into a cohesive black edition.",
-    "solution": "Rebuilt it as a dependency-free static site with the original structure, key dimensions and breakpoints. Collected each of the 397 textures with its name, author, tags and source, then rewrote the colour picker, search autocomplete, clipboard copy, lazy loading and six-size wallpaper generator. Recrafted the interface in black, white and grey, replaced the original's broken white-wall-2.png with a matching synthetic texture, and deployed to GitHub Pages.",
-    "stack": ["1:1 replica", "Static site", "Black theme"],
+    "status": "Live · Original design notes",
+    "name": "纹理即氛围 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/transparent-textures-black/",
     "repoUrl": "https://github.com/wulinjun007/transparent-textures-black",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "lovable-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Lovable homepage · 1:1 replica",
-    "tagline": "The AI app-builder homepage—gradient, motion and interactions—moved into the browser.",
-    "desc": "Rebuilt the SVG gradient hero with parallax entrance, typewriter AI composer, Solutions and Resources mega-menus, rotating customer logos, five-story accordion, draw-in growth chart and glowing footer CTA, with every font, photo, logo and inline SVG localized and full desktop/mobile support.",
-    "problem": "An AI product homepage carried by visual atmosphere, scroll storytelling and dozens of micro-interactions—can it feel the same once detached from the live site?",
-    "solution": "Kept the original DOM structure, design tokens and compiled styles, and rebuilt it as a build-free static site: vanilla JS reimplements the composer, mega-menus, story accordions, logo rotation, chart entrance and adaptive header. All fonts, photos, logos and inline SVGs are localized, paths switched to relative and deployed to GitHub Pages, with loading and interaction checks run in Playwright from 390 to 1920px.",
-    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "status": "Live · Original design notes",
+    "name": "从提示到上线 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/lovable-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/lovable-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "opendesign-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "OpenDesign zh-CN homepage · 1:1 replica",
-    "tagline": "An AI creation homepage with a WebGL hero and scroll-driven storytelling, rebuilt in the browser.",
-    "desc": "Rebuilt the three-slide promo carousel and countdown, condensing navigation, WebGL mist hero, four-step scroll story, five showcase categories, open-source stats, FAQ and footer; the layout matches the original at 16,462px on desktop and 11,107px on mobile.",
-    "problem": "Can a long homepage built on WebGL, scroll-driven storytelling, multiple videos, shadow-DOM promo copy and constant motion keep the same layout, pacing and interactions without depending on the live site?",
-    "solution": "Kept the original structure and stylesheet order, localized every font, image, video and data snapshot, removed analytics and tracking, rebuilt the three-slide promo carousel, and fixed CSS-variable and asset resolution under a GitHub Pages sub-path. Compared against the live site with Playwright at 1440px and 390px, with layouts, interactions and asset loads all verified error-free.",
-    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "status": "Live · Original design notes",
+    "name": "首屏作为海报 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/opendesign-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/opendesign-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "v0-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "v0.app homepage · 1:1 replica",
-    "tagline": "Vercel's AI app builder homepage, rebuilt with nine animated bento cards, a draggable video carousel and full sub-pages.",
-    "desc": "Rebuilt in React 19, TypeScript and Vite: the hero prompt composer with model picker and suggestion chips, a hover Templates mega-menu, six featured template cards, nine animated bento feature cards, brand marquee, draggable mobile-site carousel with hover video playback, CTA and footer — plus eight sub-pages including templates, template details, pricing, enterprise, students, iOS, FAQ, docs and AI policy, with automatic Chinese localization.",
-    "problem": "Can a modern AI product homepage full of scroll-driven motion, a draggable carousel and hover-to-play videos be matched section by section on desktop and mobile inside a React codebase, then hosted under a GitHub Pages sub-path with working deep links?",
-    "solution": "Captured the live DOM, design tokens, fonts and assets, then rebuilt every section in React and Vite with IntersectionObserver-driven bento motion. Verified desktop and mobile coordinates, type and section heights against the original (document height 4839px / 7765px, hero pixel diff below 0.4/255), solved sub-path hosting with Vite base, an asset() helper and 404.html, and regression-tested every route and interaction with Playwright.",
+    "status": "Live · Original design notes",
+    "name": "模板与灵感 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
-      "React",
-      "Vite",
-      "Playwright"
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/v0-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/v0-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "axure-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Axure RP homepage · 1:1 replica",
-    "tagline": "The Axure RP 11 product homepage, rebuilt pixel for pixel from hero to footer.",
-    "desc": "Gradient hero, product screenshot, three feature sections, no-code interactions, team sharing, partner band and CTA — with a shrinking sticky header, dropdown navigation, full-screen slide-out menu and scroll reveals, all adapted across desktop, tablet and mobile breakpoints.",
-    "problem": "Can a SaaS homepage with a shrinking fixed navigation, oversized product screenshot, stat banner, reveal animations and a full-screen mobile menu be rebuilt truly 1:1 without depending on the live site?",
-    "solution": "Rebuilt it as a Vite + vanilla HTML/CSS/JS static site using the original structure, type scale, spacing, breakpoints and image assets. All fonts, images and the favicon are local and loaded through relative paths for GitHub Pages. Playwright checks at 1440, 1024, 768 and 390 verified dimensions and interactions: at 1440 the page is 5900px tall just like the original, with key elements within 1px.",
-    "stack": ["1:1 replica", "Static site", "Playwright"],
+    "status": "Live · Original design notes",
+    "name": "首页的说服路径 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
+    "stack": [
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
+    ],
     "url": "https://wulinjun007.github.io/axure-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/axure-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "framer-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Framer homepage · 1:1 replica",
-    "tagline": "Framer's full AI website builder homepage, rebuilt in the browser with its demo video, scroll-linked Agents panel and platform bento grid.",
-    "desc": "Rebuilt the fixed header with three mega menus, 21-second hero demo video, customer logo wall, canvas editor preview, Design / CMS / Code feature cards with a sticky AI chat panel that changes as you scroll, MCP terminal, bento platform grid, dual-row site ticker, customer story carousel, Marketplace browser and prompt CTA. The desktop page matches the original's 12,438px height, with every font, image, video and logo localized and a responsive mobile layout.",
-    "problem": "Can a long AI website builder homepage — with scroll storytelling, a sticky interactive panel, looping galleries, a prompt composer and dense product demos — keep the same layout, pacing and interactions using only local static assets and no third-party scripts?",
-    "solution": "Rebuilt every section in vanilla HTML, CSS and JavaScript, matching the height, spacing and line breaks of all ten desktop sections at 1440px against the live site and adding 1280 / 1024 / 768 / 390 breakpoints. Reimplemented the three mega menus, the scroll-aware Design / CMS / Code agent panel, video controls, typewriter prompt and suggestion chips, MCP copy button, language menu and persistent cookie banner. Localized every visual asset, logo, font and the 2.3MB demo video, deployed to GitHub Pages and verified zero console errors, failed requests or mobile overflow with Playwright.",
+    "status": "Live · Original design notes",
+    "name": "动效即语言 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
+      "Original design notes",
       "Static site",
-      "Playwright"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/framer-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/framer-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "bolt-new-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Bolt.new homepage · 1:1 replica",
-    "tagline": "Bolt.new's “build apps with words” homepage, moved into the browser with its typewriter prompt, auth dialog and animated showcase sections.",
-    "desc": "Rebuilt the animated gradient hero with grain, looping typewriter placeholder, editable multi-line prompt, Plan / Generate plan toggle, attachments and Enhance menu, Standard / Max model rotation, four synchronized design-system slides, grain and footer shimmer canvases, Solutions / Resources mega-menus, mobile drawer and full sign-in / sign-up dialogs. Kept the captured DOM and compiled styles, and rebuilt interactions in Vite with vanilla JS modules; all fonts and assets are localized and work under a GitHub Pages sub-path.",
-    "problem": "Can an AI app-builder homepage carried by gradient atmosphere, a chat-style prompt and dozens of micro-interactions keep the same look, input feel and complete interactions once detached from the live site?",
-    "solution": "Kept the captured homepage DOM, design tokens and compiled styles, then added each state and interaction as vanilla JS modules over a static Vite build: prompt editor, Plan mode, plus menu, type selector, model and design-system carousels, auth flow, mega-menus, mobile drawer, grain and shimmer canvases, and draggable logo wall. All assets use relative paths and were verified under a GitHub Pages sub-path at 1440×900 and 390×844 with no failed requests or horizontal overflow.",
+    "status": "Live · Original design notes",
+    "name": "一句话到产品 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
-      "Vite",
+      "Original design notes",
       "Static site",
-      "Chromium"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/bolt-new-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "muzli-homepage-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Muzli CN homepage · 1:1 replica",
-    "tagline": "The inspiration homepage designers open every day, rebuilt with its scrolling gallery and sign-in dialog intact.",
-    "desc": "Rebuilt the fixed header with Muzli PRO badge and six-item product menu, hero headline and Chrome install CTA, 180-second looping inspiration wall, four feature sections, full-bleed CTA, eight company logos, four five-star reviews, full footer and 16-language switcher; added the mobile drawer, sign-in / sign-up modal, feed-to-store link and CookieConsent banner, with every font, icon and image stored locally.",
-    "problem": "Can a design-inspiration homepage carried by editorial typography, an auto-scrolling gallery and layers of interaction — product dropdown, auth modal, mobile drawer and cookie consent — stay pixel-faithful and fully usable once detached from the live site?",
-    "solution": "Kept the original DOM, compiled styles, breakpoints and asset pipeline, localizing the Tailwind stylesheet, component CSS, icomoon icon font, Instrument Serif / Poppins fonts and all images; rewrote the product dropdown, mobile drawer, ?auth=signin login modal, feed-to-store click and CookieConsent 2.8.9 banner in vanilla JS. Compared slice by slice against the live site at 1280×720: the hero, feature sections, CTA, reviews and footer match pixel for pixel with a mean difference under 0.01/255. Switched to relative paths and deployed on GitHub Pages.",
+    "status": "Live · Original design notes",
+    "name": "灵感瀑布流 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
+      "Original design notes",
       "Static site",
-      "Playwright"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/muzli-homepage-replica/",
     "repoUrl": "https://github.com/wulinjun007/muzli-homepage-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "pockyt-shop-replica",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Pockyt Shop brands homepage · 1:1 replica",
-    "tagline": "Pockyt Shop's global gift-card storefront, brought into the browser with its 4-column desktop grid, mobile infinite scroll and complete browsing flow.",
-    "desc": "Rebuilt the 4-column desktop brand grid, sticky header, category navigation, region picker and pagination alongside the mobile top bar, hero banner, horizontal category strip, 2-column infinite scroll and bottom tab bar. Added instant search with region grouping, brand detail pages (fixed and range amounts, validation, discount totals, payment methods), sign-in and register, favorites, help centre, modals and Chinese/English switching. All 569 brand records, 391 products and 439 images are localized and work under a GitHub Pages project sub-path.",
-    "problem": "Can a responsive gift-card storefront — 4 columns on desktop, 2 on mobile — keep its layout, assets, interaction flow and complete browsing journey once detached from the live APIs and sign-in system?",
-    "solution": "Kept the original stylesheet system and DOM structure, rebuilding both responsive layouts in vanilla HTML, CSS and JS: category/region filters, pagination, mobile infinite scroll, instant search with grouped results, brand detail pages, favorites, sign-in/register and locale switching. All brand, product, detail and image data were captured locally; relative URLs with a dynamic base support GitHub Pages project sub-paths. Layout and interactions were checked at 1280×720 and 390×844.",
+    "status": "Live · Original design notes",
+    "name": "礼品卡商城的货架逻辑 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
+      "Original design notes",
       "Static site",
-      "Vanilla JS",
-      "GitHub Pages"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/pockyt-shop-replica/",
     "repoUrl": "https://github.com/wulinjun007/pockyt-shop-replica",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "nothing-homepage-clone",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Nothing US homepage · 1:1 replica",
-    "tagline": "Nothing's US homepage — dot-matrix overlay, frosted header and full product story — moved into the browser with three brand films and every interaction.",
-    "desc": "Rebuilt all 11 homepage sections: the hero film, four-tile category row, full-screen Headphone (1) Pro image, NYC interview, Make it yours collage, V campaign film, CMF speakers, Charli xcx battery-test film and story, Why buy row, newsletter and footer. Self-hosted the original NType82 / Ndot / Geist / Geist Mono typefaces, 20 images and 3 local MP4 videos; the page height matches the live site at 1440px (8467px) and 390px (7498px).",
-    "problem": "Can a consumer-tech homepage carried by custom type, a dot-matrix overlay, frosted navigation and multiple brand films keep the same layout, pacing and complete interactions once detached from the live site's scripts?",
-    "solution": "Kept the captured homepage DOM and compiled styles, replaced each Mux player with local MP4 video, localized every Sanity / Shopify image and font, and rebuilt the announcement rotation, hide-on-scroll header, Audio / Phones hover mega menus, cart drawer, mobile submenu, Charli video hover controls, newsletter validation and footer Ship to / Language / Consent dialogs in vanilla JavaScript. Verified with Playwright at 1440×1000, 390×844 and 320–1920px breakpoints: zero external requests, zero console errors and no horizontal overflow.",
+    "status": "Live · Original design notes",
+    "name": "点阵、透明与光 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
+      "Original design notes",
       "Static site",
-      "Vanilla JS",
-      "Playwright"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/nothing-homepage-clone/",
     "repoUrl": "https://github.com/wulinjun007/nothing-homepage-clone",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "pockyt-shop-clone",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Pockyt Shop storefront · 1:1 replica",
-    "tagline": "Pockyt Shop's global gift-card storefront rebuilt end to end — brand home, search, gift-card details, wallet and account — with Vite and vanilla JS.",
-    "desc": "Rebuilt the desktop sticky header, search, category nav, region picker, animated fraud banner, 4-column brand grid and pagination, plus the mobile gradient header, announcement banner, horizontal category strip, 2-column infinite scroll and bottom tab bar. Added instant search, mobile grouped search with history, gift-card details (fixed and range amounts, validation, channel discounts, expandable payment methods), favorites, sign-in/register, help centre, terms/privacy pages and modals, with Chinese/English switching. All 283 purchasable brands, 290+ brand images and UI assets are stored locally with relative URLs for GitHub Pages project sub-paths.",
-    "problem": "Can a gift-card storefront with separate 4-column desktop and 2-column mobile layouts keep pixel-level visual parity once detached from the live APIs and auth system, while running the full browsing, search, detail, checkout-entry and account flow?",
-    "solution": "Kept the original Taro rem scaling, stylesheets and DOM structure, then rebuilt routing, state and event delegation in Vite with vanilla JS: category/region filters, pagination, mobile infinite scroll, desktop inline search, mobile grouped search, denomination selection and channel-discount totals, sign-in gating and persisted favorites. Brand, product, copy and image data were captured locally. The 1280 desktop and 390 mobile homepages were compared against the live screenshots with mean channel differences of 0.79/255 and 0.68/255; relative asset paths were verified under the GitHub Pages sub-path with no failed requests.",
+    "status": "Live · Original design notes",
+    "name": "从浏览到选择 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
-      "Vite",
-      "Vanilla JS",
-      "GitHub Pages"
+      "Original design notes",
+      "Static site",
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
     "repoUrl": "https://github.com/wulinjun007/pockyt-shop-clone",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "dumate-clone",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Baidu DuMate homepage · 1:1 replica",
-    "tagline": "The full Baidu DuMate site — homepage, practice gallery and download page — rebuilt in the browser with every image, script and 53-second product film stored locally.",
-    "desc": "Rebuilt the “真干活，用搭子” hero with floating prompt bubbles, scenario switcher, three feature cards, 53-second product video, enterprise product panorama, personal and enterprise pricing plans, partner ecosystem, logo wall and docs cards, plus the practice-case masonry gallery and standalone download page. Kept the original prerendered DOM, compiled styles and interaction scripts; localized every image, SVG, video and 520 case covers, replaced analytics with a local placeholder pixel, and removed any runtime dependency on the original CDN or backend.",
-    "problem": "Can a site made of a prerendered React homepage, long-page scrolling, video, multiple tabbed panels, a separate case gallery and a download page keep its pixel-level look and complete interactions after being detached from the original CDN and backend, and still deploy cleanly under a GitHub Pages sub-path?",
-    "solution": "Kept the SSR DOM, compiled CSS/JS and all media, rewrote them to local paths and disabled analytics. The case gallery uses a small Python pagination API for local preview; the release build adds a /dumate-clone/ base prefix everywhere and swaps the API call for a static JSON fetch with client-side filtering and pagination. Playwright checks against the live site confirmed identical page heights (9629px desktop, 8484px mobile), full-page pixel differences of about 1.4% and 0.5% (all from dynamic carousels and floating bubbles), a pixel-identical download page, and working scenario tabs, video playback, pricing / category filters and pagination.",
+    "status": "Live · Original design notes",
+    "name": "场景化价值表达 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
+      "Original design notes",
       "Static site",
-      "GitHub Pages",
-      "Playwright"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/dumate-clone/",
     "repoUrl": "https://github.com/wulinjun007/dumate-clone",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   },
   {
     "id": "resn-website-clone",
     "category": "experiment",
     "categoryLabel": "Experiment",
-    "status": "Live · Study replica",
-    "name": "Resn website · 1:1 replica",
-    "tagline": "Resn's WebGL glass drop, click-and-hold interactions, horizontal work carousel and 80 project case studies, brought together as a self-contained creative agency site.",
-    "desc": "A full recreation of Resn's single-page site: drop preloader, glass-shard WebGL background with multiple click-and-hold interactives, the Discover full-screen menu, a draggable carousel of 18 featured projects, a filterable overview of 80 enabled projects, project case studies (images, videos, carousels, mask comparisons), About, Contact, Privacy and a locally hosted showreel. Kept the original frontend shell, Fort typefaces, 3D models, audio and 2,000+ local assets, removed third-party analytics and HubSpot, replaced the subscribe endpoint with a small local Node service, and made every path work under a GitHub Pages sub-path.",
-    "problem": "Can a creative agency site carried by WebGL atmosphere, physics-based drag navigation, multiple interactive backgrounds and dozens of bespoke animations keep the same look and complete browsing experience once detached from the live site?",
-    "solution": "Used the original single-page shell, compiled scripts and data as the baseline, then localized images, fonts, audio, models and a compressed showreel for all 80 enabled projects. Fixed relative paths for templates, video and assets so the site runs at both a local root and a GitHub Pages sub-path; removed external tracking, swapped the subscribe call for a local mock endpoint, and verified the preloader, menu, carousel, filtering, project pages, showreel, audio and mobile layout with Playwright at 1440×900 and 390×844.",
+    "status": "Live · Original design notes",
+    "name": "实验性创意机构官网 · Original design notes",
+    "tagline": "An original design-notes site: layout, hierarchy and interaction methods, with no brand assets, login or forms.",
+    "desc": "Original design notes replacing an earlier third-party replica: three field notes and one pure front-end sample, with no brand assets, inputs or external requests.",
+    "problem": "How to explain interface methods clearly while avoiding any brand assets, login, payment or form elements.",
+    "solution": "Rewritten as an original design-notes site: three field notes plus one pure front-end sample; no brand assets, inputs, external requests or data upload.",
     "stack": [
-      "1:1 replica",
-      "WebGL",
-      "Vanilla JavaScript",
+      "Original design notes",
       "Static site",
-      "GitHub Pages"
+      "Zero external requests"
     ],
     "url": "https://wulinjun007.github.io/resn-website-clone/",
     "repoUrl": "https://github.com/wulinjun007/resn-website-clone",
     "external": true,
-    "cta": "Open the replica"
+    "cta": "Open the design notes"
   }
 ]
