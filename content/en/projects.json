@@ -554,5 +554,26 @@
     "repoUrl": "https://github.com/wulinjun007/pockyt-shop-clone",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "dumate-clone",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Baidu DuMate homepage · 1:1 replica",
+    "tagline": "The full Baidu DuMate site — homepage, practice gallery and download page — rebuilt in the browser with every image, script and 53-second product film stored locally.",
+    "desc": "Rebuilt the “真干活，用搭子” hero with floating prompt bubbles, scenario switcher, three feature cards, 53-second product video, enterprise product panorama, personal and enterprise pricing plans, partner ecosystem, logo wall and docs cards, plus the practice-case masonry gallery and standalone download page. Kept the original prerendered DOM, compiled styles and interaction scripts; localized every image, SVG, video and 520 case covers, replaced analytics with a local placeholder pixel, and removed any runtime dependency on the original CDN or backend.",
+    "problem": "Can a site made of a prerendered React homepage, long-page scrolling, video, multiple tabbed panels, a separate case gallery and a download page keep its pixel-level look and complete interactions after being detached from the original CDN and backend, and still deploy cleanly under a GitHub Pages sub-path?",
+    "solution": "Kept the SSR DOM, compiled CSS/JS and all media, rewrote them to local paths and disabled analytics. The case gallery uses a small Python pagination API for local preview; the release build adds a /dumate-clone/ base prefix everywhere and swaps the API call for a static JSON fetch with client-side filtering and pagination. Playwright checks against the live site confirmed identical page heights (9629px desktop, 8484px mobile), full-page pixel differences of about 1.4% and 0.5% (all from dynamic carousels and floating bubbles), a pixel-identical download page, and working scenario tabs, video playback, pricing / category filters and pagination.",
+    "stack": [
+      "1:1 replica",
+      "Static site",
+      "GitHub Pages",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/dumate-clone/",
+    "repoUrl": "https://github.com/wulinjun007/dumate-clone",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
