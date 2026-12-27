@@ -648,5 +648,26 @@
     "repoUrl": "https://github.com/wulinjun007/nothing-homepage-clone",
     "external": true,
     "cta": "打开复刻站"
+  },
+  {
+    "id": "pockyt-shop-clone",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "已上线 · 学习复刻",
+    "name": "Pockyt Shop 商城全站 · 1:1 复刻",
+    "tagline": "把 Pockyt Shop 全球礼品卡商城从品牌首页、搜索、详情到卡包与个人中心，用 Vite + 原生 JS 完整重建。",
+    "desc": "还原桌面端吸顶页头、搜索、分类导航、地区选择、防诈骗滚动横幅、4 列品牌网格与分页，以及移动端渐变头部、公告 Banner、横向分类条、2 列无限加载和底部 Tabbar；补全即时搜索、移动端分组搜索与历史记录、品牌详情（面额 / 区间面额、金额校验、渠道折扣、支付方式展开）、收藏、登录注册、帮助中心、条款 / 隐私页与多种弹窗，并支持中英文切换。283 个可购品牌、290+ 品牌图片与全部文案、样式资源本地化，使用相对路径适配 GitHub Pages 子路径。",
+    "problem": "一个同时拥有桌面 4 列与移动端 2 列两套版式的礼品卡商城，脱离原站接口与登录体系后，能否保持首屏逐像素一致，并把筛选、搜索、详情购卡与个人中心整条链路跑通？",
+    "solution": "沿用原站 Taro rem 适配、样式与 DOM 结构，以 Vite + 原生 JS 重建路由、状态和事件委托：分类 / 地区筛选、分页、移动端无限滚动、桌面内联搜索与移动端分组搜索、详情面额与渠道折扣计算、登录 / 注册拦截和收藏持久化；品牌、商品、文案与图片全部抓取到本地。1280 桌面与 390 移动首页与原站截图逐像素对比，平均通道差分别为 0.79/255 与 0.68/255；相对资源路径在 GitHub Pages 子路径实测无失败请求。",
+    "stack": [
+      "1:1 复刻",
+      "Vite",
+      "原生 JS",
+      "GitHub Pages"
+    ],
+    "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
+    "repoUrl": "https://github.com/wulinjun007/pockyt-shop-clone",
+    "external": true,
+    "cta": "打开复刻站"
   }
 ]

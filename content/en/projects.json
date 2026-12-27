@@ -533,5 +533,26 @@
     "repoUrl": "https://github.com/wulinjun007/nothing-homepage-clone",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "pockyt-shop-clone",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Pockyt Shop storefront · 1:1 replica",
+    "tagline": "Pockyt Shop's global gift-card storefront rebuilt end to end — brand home, search, gift-card details, wallet and account — with Vite and vanilla JS.",
+    "desc": "Rebuilt the desktop sticky header, search, category nav, region picker, animated fraud banner, 4-column brand grid and pagination, plus the mobile gradient header, announcement banner, horizontal category strip, 2-column infinite scroll and bottom tab bar. Added instant search, mobile grouped search with history, gift-card details (fixed and range amounts, validation, channel discounts, expandable payment methods), favorites, sign-in/register, help centre, terms/privacy pages and modals, with Chinese/English switching. All 283 purchasable brands, 290+ brand images and UI assets are stored locally with relative URLs for GitHub Pages project sub-paths.",
+    "problem": "Can a gift-card storefront with separate 4-column desktop and 2-column mobile layouts keep pixel-level visual parity once detached from the live APIs and auth system, while running the full browsing, search, detail, checkout-entry and account flow?",
+    "solution": "Kept the original Taro rem scaling, stylesheets and DOM structure, then rebuilt routing, state and event delegation in Vite with vanilla JS: category/region filters, pagination, mobile infinite scroll, desktop inline search, mobile grouped search, denomination selection and channel-discount totals, sign-in gating and persisted favorites. Brand, product, copy and image data were captured locally. The 1280 desktop and 390 mobile homepages were compared against the live screenshots with mean channel differences of 0.79/255 and 0.68/255; relative asset paths were verified under the GitHub Pages sub-path with no failed requests.",
+    "stack": [
+      "1:1 replica",
+      "Vite",
+      "Vanilla JS",
+      "GitHub Pages"
+    ],
+    "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
+    "repoUrl": "https://github.com/wulinjun007/pockyt-shop-clone",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
