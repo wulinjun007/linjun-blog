@@ -512,5 +512,26 @@
     "repoUrl": "https://github.com/wulinjun007/pockyt-shop-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "nothing-homepage-clone",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Nothing US homepage · 1:1 replica",
+    "tagline": "Nothing's US homepage — dot-matrix overlay, frosted header and full product story — moved into the browser with three brand films and every interaction.",
+    "desc": "Rebuilt all 11 homepage sections: the hero film, four-tile category row, full-screen Headphone (1) Pro image, NYC interview, Make it yours collage, V campaign film, CMF speakers, Charli xcx battery-test film and story, Why buy row, newsletter and footer. Self-hosted the original NType82 / Ndot / Geist / Geist Mono typefaces, 20 images and 3 local MP4 videos; the page height matches the live site at 1440px (8467px) and 390px (7498px).",
+    "problem": "Can a consumer-tech homepage carried by custom type, a dot-matrix overlay, frosted navigation and multiple brand films keep the same layout, pacing and complete interactions once detached from the live site's scripts?",
+    "solution": "Kept the captured homepage DOM and compiled styles, replaced each Mux player with local MP4 video, localized every Sanity / Shopify image and font, and rebuilt the announcement rotation, hide-on-scroll header, Audio / Phones hover mega menus, cart drawer, mobile submenu, Charli video hover controls, newsletter validation and footer Ship to / Language / Consent dialogs in vanilla JavaScript. Verified with Playwright at 1440×1000, 390×844 and 320–1920px breakpoints: zero external requests, zero console errors and no horizontal overflow.",
+    "stack": [
+      "1:1 replica",
+      "Static site",
+      "Vanilla JS",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/nothing-homepage-clone/",
+    "repoUrl": "https://github.com/wulinjun007/nothing-homepage-clone",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
