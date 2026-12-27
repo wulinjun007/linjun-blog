@@ -471,5 +471,25 @@
     "repoUrl": "https://github.com/wulinjun007/bolt-new-homepage-replica",
     "external": true,
     "cta": "Open the replica"
+  },
+  {
+    "id": "muzli-homepage-replica",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Live · Study replica",
+    "name": "Muzli CN homepage · 1:1 replica",
+    "tagline": "The inspiration homepage designers open every day, rebuilt with its scrolling gallery and sign-in dialog intact.",
+    "desc": "Rebuilt the fixed header with Muzli PRO badge and six-item product menu, hero headline and Chrome install CTA, 180-second looping inspiration wall, four feature sections, full-bleed CTA, eight company logos, four five-star reviews, full footer and 16-language switcher; added the mobile drawer, sign-in / sign-up modal, feed-to-store link and CookieConsent banner, with every font, icon and image stored locally.",
+    "problem": "Can a design-inspiration homepage carried by editorial typography, an auto-scrolling gallery and layers of interaction — product dropdown, auth modal, mobile drawer and cookie consent — stay pixel-faithful and fully usable once detached from the live site?",
+    "solution": "Kept the original DOM, compiled styles, breakpoints and asset pipeline, localizing the Tailwind stylesheet, component CSS, icomoon icon font, Instrument Serif / Poppins fonts and all images; rewrote the product dropdown, mobile drawer, ?auth=signin login modal, feed-to-store click and CookieConsent 2.8.9 banner in vanilla JS. Compared slice by slice against the live site at 1280×720: the hero, feature sections, CTA, reviews and footer match pixel for pixel with a mean difference under 0.01/255. Switched to relative paths and deployed on GitHub Pages.",
+    "stack": [
+      "1:1 replica",
+      "Static site",
+      "Playwright"
+    ],
+    "url": "https://wulinjun007.github.io/muzli-homepage-replica/",
+    "repoUrl": "https://github.com/wulinjun007/muzli-homepage-replica",
+    "external": true,
+    "cta": "Open the replica"
   }
 ]
